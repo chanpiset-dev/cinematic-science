@@ -1,5 +1,5 @@
 {
-  "version": "2.0c-ending-preview",
+  "version": "2.0d-preview",
   "narration": {
     "model": "speech/elevenlabs-v4",
     "voice": "Jarnathan",
@@ -11,5 +11,6 @@
   "music": "Original harmonic sample-style piano and bowed-string synthesis; no external recording",
   "visuals": "Original Canvas2D; opaque sphere; numerical Schwarzschild null-ray disk image with artistic emissivity, no observed image",
   "math": "KaTeX 0.16.22 CDN pinned by SRI, native MathML fallback",
-  "ending": "Reuses existing procedural geometry and numerical black-hole model; graphical match cuts not physical transformations"
+  "ending": "Wavefront recap and black-hole/title without duplicated equation",
+  "story": "Progressive geometry, circular wavefront light cone, software perspective mesh, paired field-equation visual. Models schematic."
 }

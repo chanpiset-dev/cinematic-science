@@ -1,1 +1,9 @@
-import {blackHole,ring,line,series,dot,label,L,gold,blue,TAU,ease,glow} from "../js/core/visuals.js";export default function(c,t,d,v,q){const p=q.p;if(q.i===0){return}if(q.i===1){const r=100*(1-ease(p)) + 18,a=t*1.5;for(const s of [-1,1]){c.save();c.translate(s*r*Math.cos(a),s*r*Math.sin(a)*.65);blackHole(c,13,t);c.restore()}for(let i=0;i<5;i++)ring(c,0,0,50+i*30+p*25,"rgba(122,192,248,.16)",1.1);return}if(q.i===2){const h=.19*Math.sin(t*3.1);ring(c,0,0,140,"#526779",1);for(let i=0;i<24;i++){const a=i*TAU/24;dot(c,140*(1+h)*Math.cos(a),140*(1-h)*Math.sin(a),4,blue)}line(c,series(96,u=>[140*(1+h)*Math.cos(u*TAU),140*(1-h)*Math.sin(u*TAU)]),gold,2);label(c,L(v,"＋偏極・振幅を誇張","PLUS POLARIZATION / EXAGGERATED"),0,180,16,gold);return}line(c,[[-170,120],[-170,-115],[170,-115]],"#8ea6bf",9);line(c,[[-170,120],[-170,-115],[170,-115]],gold,2);dot(c,-170,120,8,blue);dot(c,170,-115,8,blue);dot(c,-170,-115,12,gold);label(c,L(v,"干渉計（模式図）","INTERFEROMETER SCHEMATIC"),20,20,17);label(c,"2015",20,65,42,gold);label(c,L(v,"重力波の初直接検出","FIRST DIRECT DETECTION"),20,111,17,blue)}
+import {blackHole,label,L,gold,blue,line,series,TAU} from "../js/core/visuals.js";
+import {curvedMesh,massBall,bendingRay,ramp,waveRing} from "../js/core/story.js";
+export default function(c,t,d,v,q){
+ if(t<2){blackHole(c,54-16*ramp(t,0,2),t);return}
+ if(t<12){const k=ramp(t,2,4),mass=ramp(t,2,3);c.save();c.translate(-142,25);curvedMesh(c,{strength:k,angle:.38+.18*ramp(t,4,12),scale:60,mass:false});bendingRay(c,k,ramp(t,4,9),[0,0],.55);c.restore();c.save();c.translate(142,25);massBall(c,0,0,42*mass);c.restore();label(c,L(v,"曲率の模式図","CURVATURE SCHEMATIC"),-142,128,13,blue);label(c,L(v,"質量源の例","EXAMPLE: MASS SOURCE"),142,128,13,gold);return}
+ if(t<15){const k=ramp(t,12,15),r=65*(1-k)+12,a=t*1.6;for(const s of [-1,1]){c.save();c.translate(s*r*Math.cos(a),s*r*Math.sin(a)*.6);blackHole(c,10,t);c.restore()}return}
+ waveRing(c,t-15);label(c,L(v,"重力波・振幅を誇張","GRAVITATIONAL WAVE · EXAGGERATED"),0,133,13);
+ if(t>=19){label(c,L(v,"2015年　初の直接検出","2015 · FIRST DIRECT DETECTION"),0,-135,22,gold)}
+}

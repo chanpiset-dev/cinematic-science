@@ -2,4 +2,4 @@ import assert from "node:assert/strict";import fs from "node:fs";import {validat
 
 import {classifyImpact,traceRay} from "../js/core/blackhole.js";assert.equal(classifyImpact(5.1),"capture");assert.equal(classifyImpact(5.3),"escape");assert.ok(["disk","capture","escape"].includes(traceRay(10,2).kind));console.log("Schwarzschild checks passed");
 
-import {endingStage} from "../scenes/08-epilogue.js";assert.deepEqual([0,2.8,5.3,7.6,9.8,12,15].map(endingStage),[0,1,2,3,4,5,5]);assert.equal(d.scenes[8].shotCues.length,6);for(const l of ["ja","en"]){const n=d.scenes[8].narration[l];assert.equal(n.cues.length,3);assert.ok(n.cues.every(x=>x.end<=15))}console.log("ending timeline checks passed");
+import {endingStage} from "../scenes/08-epilogue.js";assert.deepEqual([0,2,6,9].map(endingStage),[0,1,2,2]);assert.equal(d.scenes[4].durationSec,24);assert.equal(d.scenes[8].durationSec,9);for(const s of d.scenes)for(const l of ["ja","en"]){const n=s.narration[l];assert.ok(n.cues.every(q=>q.end<=s.durationSec));assert.ok(n.cues.every(q=>!/^\p{P}+$/u.test(q.text)))}console.log("story timing passed");

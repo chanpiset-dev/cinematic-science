@@ -13,3 +13,15 @@
 @media(max-height:440px){.formula.finale #math{font-size:22px}#endingTitle{margin-top:10px}#endingTitle h2{font-size:28px}#endingTitle p{font-size:12px}}
 
 #film.end-title .chapter-label{opacity:0}.formula:not(.angle) #math{font-size:clamp(18px,3.5vw,44px)}.formula.finale #math{font-size:clamp(17px,3.2vw,40px)}.formula #mathlabels span{border-top:0}@media(max-width:480px){.formula:not(.angle) #math{font-size:clamp(14px,4.3vw,22px)}.formula.finale #math{font-size:clamp(14px,4.1vw,21px)}}
+
+/* A dedicated formula strip, separate from the picture and caption band. */
+.chapter-label{top:clamp(59px,8vh,85px)}.chapter-label h2{font-size:clamp(18px,2.3vw,30px)}
+.formula.angle{top:auto;bottom:clamp(151px,22vh,186px);transform:translateX(-50%);background:#06101be8;border-radius:5px;padding:1px 8px;width:max-content;max-width:92vw}
+.formula.angle #math{font-size:clamp(18px,2.4vw,32px)}.formula.angle .katex-display{margin:.15em 0}
+.formula.paired{top:clamp(124px,23vh,185px);width:min(92%,850px)}
+.formula.paired #math{font-size:clamp(15px,3vw,37px)}
+.formula.finale{top:45%;width:92%}.formula.finale #math{display:none}.formula #math[hidden],.formula #mathlabels[hidden]{display:none}
+#endingTitle{margin:0} .captions{max-width:min(90vw,900px);font-size:clamp(14px,1.7vw,20px);font-weight:450;text-wrap:balance;word-break:normal;overflow-wrap:break-word}
+.science{bottom:clamp(175px,25vh,220px);font-size:10px;max-width:84vw}
+.equation-scene .science{display:none}
+@media(max-width:480px){.chapter-label{top:62px}.formula.paired{top:28%}.formula.paired #math{font-size:clamp(12px,4.1vw,18px)}.formula.angle{bottom:155px}.captions{bottom:100px;font-size:14px}.science{bottom:166px}}

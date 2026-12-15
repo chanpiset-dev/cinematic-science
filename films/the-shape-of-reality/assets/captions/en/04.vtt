@@ -1,15 +1,27 @@
 WEBVTT
 
-NOTE Provisional captions; narration not recorded.
+NOTE Editorial timings; narration not recorded.
 
 1
-00:00:00.450 --> 00:00:07.668
-Special relativity combines space and time into spacetime.
+00:00:00.200 --> 00:00:05.000
+A flash of light spreads at a constant speed.
 
 2
-00:00:07.668 --> 00:00:10.780
-Objects trace worldlines.
+00:00:05.000 --> 00:00:11.000
+Stack the circular wavefronts along the time axis.
 
 3
-00:00:10.780 --> 00:00:17.500
-The light cone marks the boundary of causal influence.
+00:00:11.000 --> 00:00:14.000
+This structure is called a light cone.
+
+4
+00:00:14.000 --> 00:00:18.000
+Light travels on the cone; massive objects follow paths inside it.
+
+5
+00:00:18.000 --> 00:00:21.000
+No causal signal from the vertex can reach outside the cone.
+
+6
+00:00:21.000 --> 00:00:23.800
+With gravity, light cones describe local causal structure.

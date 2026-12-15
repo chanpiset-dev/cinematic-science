@@ -1,1 +1,4 @@
-import {gold,blue,TAU,glow,dot,line,label,flatGrid,ease,L,galaxy} from "../js/core/visuals.js";export default function(c,t,d,v,q){const p=q.p;if(q.i===0){galaxy(c,-70+70*p,0,170+45*p,.35,9);glow(c,100,-60,120,"rgba(91,143,210,",.45)}else if(q.i===1){const a=[[-175,80],[-55,-115],[138,-40],[185,105],[5,120]];for(let i=0;i<a.length;i++){let b=a[(i+1)%a.length];line(c,[a[i],[a[i][0]+(b[0]-a[i][0])*ease(p),a[i][1]+(b[1]-a[i][1])*ease(p)]],gold,1.6);dot(c,...a[i],4,blue);glow(c,...a[i],24,"rgba(122,181,245,",.4)}}else{flatGrid(c,.6*(1-p),.7+p*.4);label(c,L(v,"幾何学から時空へ","FROM GEOMETRY TO SPACETIME"),0,0,23,gold)}}
+import {galaxy,line,dot,L,label,blue,gold,ease} from "../js/core/visuals.js";
+import {plane,P,ramp,blend} from "../js/core/story.js";
+export default function(c,t,d,v,q){if(t<7){galaxy(c,-25+25*ramp(t,0,7),0,140+60*ramp(t,0,7),.35,9);if(t>3)label(c,L(v,"幾何学から時空へ","FROM GEOMETRY TO SPACETIME"),0,-150,18,gold);return}
+const k=ramp(t,7,11);c.save();c.globalAlpha*=1-k;galaxy(c,0,0,200,.35,9);c.restore();plane(c,k);const p=blend([0,0],P[0],k);dot(c,...p,4,blue)}
