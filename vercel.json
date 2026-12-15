@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/films/the-shape-of-reality/",
+      "permanent": false
+    }
+  ]
+}

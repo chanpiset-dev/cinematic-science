@@ -1,0 +1,13 @@
+{
+  "version": "2.0-preview",
+  "narration": {
+    "model": "speech/elevenlabs-v4",
+    "voice": "Jarnathan",
+    "status": "not generated; rights and eligibility not established",
+    "estimatedCredits": 64,
+    "consumedCredits": 0
+  },
+  "captionTiming": "editorial estimate, not verified against speech",
+  "music": "Original procedural Web Audio synthesis; no external music",
+  "visuals": "Original procedural Canvas2D; black hole artistic illustration, lens thin point mass approximation"
+}

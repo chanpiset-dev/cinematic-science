@@ -1,0 +1,32 @@
+{
+  "title": "THE SHAPE OF REALITY",
+  "subtitle": "From Geometry to Spacetime",
+  "play": "Begin film",
+  "pause": "Pause",
+  "resume": "Play",
+  "restart": "Replay",
+  "previous": "Previous chapter",
+  "next": "Next chapter",
+  "chapters": "Chapters",
+  "caption": "Captions",
+  "score": "Score",
+  "voice": "Narration",
+  "fullscreen": "Fullscreen",
+  "progress": "Timeline",
+  "preview": "VISUAL PREVIEW • NARRATION PENDING",
+  "missing": "Bilingual captions use provisional timing. Narration is not recorded.",
+  "audioError": "Narration unavailable. Continuing with captions.",
+  "loading": "Loading",
+  "scene": [
+    "The Shape of Reality",
+    "The Euclidean World",
+    "Beyond Straight Lines",
+    "The Geometry Within",
+    "Space Meets Time",
+    "How Geometry Becomes Gravity",
+    "The Bend of Spacetime",
+    "The Equation of Reality",
+    "The Shape of Reality"
+  ],
+  "science": "Illustration, not observational imagery"
+}
