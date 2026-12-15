@@ -270,7 +270,7 @@
             {
               "start": 0.2,
               "end": 5,
-              "text": "光を放つと、一定の速さで周囲に広がります。"
+              "text": "真空中で光を放つと、一定の速さで周囲に広がります。"
             },
             {
               "start": 5,
@@ -295,10 +295,10 @@
             {
               "start": 21,
               "end": 23.8,
-              "text": "重力がある時空では、局所的な光円錐を考えます。"
+              "text": "次は、重力のある時空へ考えを広げます。"
             }
           ],
-          "script": "光を放つと、一定の速さで周囲に広がります。各時刻の円形の波面を、時間軸に沿って重ねます。この円錐状の構造が、光円錐です。光は円錐の表面を進み、物体の世界線は内側を進みます。頂点から円錐の外側には、因果的な影響は届きません。重力がある時空では、局所的な光円錐を考えます。"
+          "script": "真空中で光を放つと、一定の速さで周囲に広がります。各時刻の円形の波面を、時間軸に沿って重ねます。この円錐状の構造が、光円錐です。光は円錐の表面を進み、物体の世界線は内側を進みます。頂点から円錐の外側には、因果的な影響は届きません。次は、重力のある時空へ考えを広げます。"
         },
         "en": {
           "src": null,
@@ -308,7 +308,7 @@
             {
               "start": 0.2,
               "end": 5,
-              "text": "A flash of light spreads at a constant speed."
+              "text": "In vacuum, light spreads at a constant speed."
             },
             {
               "start": 5,
@@ -333,10 +333,10 @@
             {
               "start": 21,
               "end": 23.8,
-              "text": "With gravity, light cones describe local causal structure."
+              "text": "Next, consider spacetime in the presence of gravity."
             }
           ],
-          "script": "A flash of light spreads at a constant speed. Stack the circular wavefronts along the time axis. This structure is called a light cone. Light travels on the cone; massive objects follow paths inside it. No causal signal from the vertex can reach outside the cone. With gravity, light cones describe local causal structure."
+          "script": "In vacuum, light spreads at a constant speed. Stack the circular wavefronts along the time axis. This structure is called a light cone. Light travels on the cone; massive objects follow paths inside it. No causal signal from the vertex can reach outside the cone. Next, consider spacetime in the presence of gravity."
         }
       }
     },
