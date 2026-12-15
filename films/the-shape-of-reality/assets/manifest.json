@@ -1,5 +1,5 @@
 {
-  "version": "2.0g-preview",
+  "version": "2.4b-preview",
   "narration": {
     "model": "speech/elevenlabs-v4",
     "voice": "Jarnathan",
@@ -7,11 +7,12 @@
     "estimatedCredits": null,
     "consumedCredits": 0
   },
-  "captionTiming": "Final editorial script v2.0G; actual speech alignment and listening pending",
+  "captionTiming": "Edited chapter 7/8; provisional until licensed narration recorded",
   "music": "Original harmonic sample-style piano and bowed-string synthesis; no external recording",
   "visuals": "Original Canvas2D; 480x280 numerical Schwarzschild disk, harmonized palette, artistic emissivity. Curvature surfaces and paths simplified.",
   "math": "KaTeX 0.16.22 CDN pinned by SRI, native MathML fallback",
   "ending": "Wavefront recap and black-hole/title without duplicated equation",
   "story": "Progressive geometry, circular wavefront light cone, software perspective mesh, paired field-equation visual. Models schematic.",
-  "lensing": "Finite Gaussian source mapped by point mass thin lens; side view angular scale exaggerated; graphical transition to Schwarzschild disk. Generated design stills are references, not scientific evidence."
+  "lensing": "Finite Gaussian source mapped by point mass thin lens; side view angular scale exaggerated; graphical transition to Schwarzschild disk. Generated design stills are references, not scientific evidence.",
+  "testAudio": "Original browser-generated non-speech tones, explicit ?audio-test=1 only; no assets or external service"
 }

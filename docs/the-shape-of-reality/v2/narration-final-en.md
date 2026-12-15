@@ -1,6 +1,6 @@
-# Final editorial narration — en (2.0G)
+# Editorial narration — en (2.4B)
 
-Jarnathan / ElevenLabs v4; not recorded. Timing subject to actual speech; rights and costs pending. Display captions are in timeline.json and VTT.
+Not recorded. Timing remains provisional.
 
 ## 01 · 0–12s
 
@@ -28,11 +28,11 @@ General relativity relates matter and energy to spacetime curvature. Track the s
 
 ## 07 · 107–134s
 
-Light travels from a distant galaxy. A foreground mass bends the light paths. One galaxy appears as multiple images. The source, lens and observer approach alignment. For a symmetric lens, exact alignment forms a ring. An Einstein ring. Now a much stronger field: a black hole. Inside the event horizon, even light cannot escape. The shadow is not the horizon itself.
+Light travels from a distant galaxy. A foreground mass bends its light. One galaxy appears as multiple images. With a symmetric lens and exact alignment, an Einstein ring appears. Now a stronger field: a black hole. Light cannot escape from inside the event horizon. The shadow differs from the horizon.
 
 ## 08 · 134–156s
 
-Matter and energy relate to spacetime curvature. Einstein's field equations express this relationship. Freely falling bodies follow spacetime geodesics. Merging black holes can generate gravitational waves. In 2015, gravitational waves were first directly detected.
+Einstein's field equations link matter and energy to spacetime curvature. Freely falling bodies follow geodesics. Merging black holes generate gravitational waves. First directly detected in 2015.
 
 ## 09 · 156–165s
 

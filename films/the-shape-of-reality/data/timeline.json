@@ -1,5 +1,5 @@
 {
-  "version": "2.0g-preview",
+  "version": "2.4b-preview",
   "totalDurationSec": 165,
   "captionTiming": "estimated editorial cues, not speech-synchronized",
   "scenes": [
@@ -467,7 +467,7 @@
             {
               "start": 3.5,
               "end": 8,
-              "text": "途中の天体の重力で、光の経路が曲がります。"
+              "text": "途中の天体の重力で、光が曲がります。"
             },
             {
               "start": 8,
@@ -476,18 +476,8 @@
             },
             {
               "start": 11,
-              "end": 13.5,
-              "text": "銀河、レンズ天体、観測者が一直線に近づきます。"
-            },
-            {
-              "start": 13.5,
-              "end": 16,
-              "text": "対称なレンズでは、完全に揃うと像が輪になります。"
-            },
-            {
-              "start": 16,
               "end": 17.5,
-              "text": "アインシュタインリングです。"
+              "text": "対称なレンズで3者が一直線に並ぶと、アインシュタインリングが現れます。"
             },
             {
               "start": 17.5,
@@ -497,15 +487,15 @@
             {
               "start": 21,
               "end": 24.2,
-              "text": "事象の地平面の内側からは光も逃げられません。"
+              "text": "地平面の内側から光は逃げられません。"
             },
             {
               "start": 24.2,
               "end": 26.8,
-              "text": "暗いシャドウは地平面そのものではありません。"
+              "text": "シャドウは地平面とは異なります。"
             }
           ],
-          "script": "遠くの銀河から光が届きます。途中の天体の重力で、光の経路が曲がります。同じ銀河が複数の像に見えます。銀河、レンズ天体、観測者が一直線に近づきます。対称なレンズでは、完全に揃うと像が輪になります。アインシュタインリングです。さらに強い重力場、ブラックホールへ。事象の地平面の内側からは光も逃げられません。暗いシャドウは地平面そのものではありません。"
+          "script": "遠くの銀河から光が届きます。途中の天体の重力で、光が曲がります。同じ銀河が複数の像に見えます。対称なレンズで三者が一直線に並ぶと、アインシュタインリングが現れます。さらに強い重力場、ブラックホールへ。地平面の内側から光は逃げられません。シャドウは地平面とは異なります。"
         },
         "en": {
           "src": null,
@@ -520,7 +510,7 @@
             {
               "start": 3.5,
               "end": 8,
-              "text": "A foreground mass bends the light paths."
+              "text": "A foreground mass bends its light."
             },
             {
               "start": 8,
@@ -529,36 +519,26 @@
             },
             {
               "start": 11,
-              "end": 13.5,
-              "text": "The source, lens and observer approach alignment."
-            },
-            {
-              "start": 13.5,
-              "end": 16,
-              "text": "For a symmetric lens, exact alignment forms a ring."
-            },
-            {
-              "start": 16,
               "end": 17.5,
-              "text": "An Einstein ring."
+              "text": "With a symmetric lens and exact alignment, an Einstein ring appears."
             },
             {
               "start": 17.5,
               "end": 21,
-              "text": "Now a much stronger field: a black hole."
+              "text": "Now a stronger field: a black hole."
             },
             {
               "start": 21,
               "end": 24.2,
-              "text": "Inside the event horizon, even light cannot escape."
+              "text": "Light cannot escape from inside the event horizon."
             },
             {
               "start": 24.2,
               "end": 26.8,
-              "text": "The shadow is not the horizon itself."
+              "text": "The shadow differs from the horizon."
             }
           ],
-          "script": "Light travels from a distant galaxy. A foreground mass bends the light paths. One galaxy appears as multiple images. The source, lens and observer approach alignment. For a symmetric lens, exact alignment forms a ring. An Einstein ring. Now a much stronger field: a black hole. Inside the event horizon, even light cannot escape. The shadow is not the horizon itself."
+          "script": "Light travels from a distant galaxy. A foreground mass bends its light. One galaxy appears as multiple images. With a symmetric lens and exact alignment, an Einstein ring appears. Now a stronger field: a black hole. Light cannot escape from inside the event horizon. The shadow differs from the horizon."
         }
       }
     },
@@ -582,31 +562,26 @@
           "cues": [
             {
               "start": 2,
-              "end": 4.5,
-              "text": "物質やエネルギーは時空の曲率と関係します。"
-            },
-            {
-              "start": 4.5,
               "end": 8,
-              "text": "この関係を表すのが、アインシュタイン方程式です。"
+              "text": "物質・エネルギーと時空の曲率を結ぶ、アインシュタイン方程式。"
             },
             {
               "start": 8,
               "end": 12,
-              "text": "自由落下する物体は、時空の測地線に沿って運動します。"
+              "text": "自由落下する物体は測地線を進みます。"
             },
             {
               "start": 12,
               "end": 19,
-              "text": "ブラックホールの合体などで重力波が生じます。"
+              "text": "ブラックホールの合体で、重力波が生じます。"
             },
             {
               "start": 19,
               "end": 21.8,
-              "text": "2015年、重力波が初めて直接検出されました。"
+              "text": "2015年、初めて直接検出されました。"
             }
           ],
-          "script": "物質やエネルギーは時空の曲率と関係します。この関係を表すのが、アインシュタイン方程式です。自由落下する物体は、時空の測地線に沿って運動します。ブラックホールの合体などで重力波が生じます。二千十五年、重力波が初めて直接検出されました。"
+          "script": "物質・エネルギーと時空の曲率を結ぶ、アインシュタイン方程式。自由落下する物体は測地線を進みます。ブラックホールの合体で、重力波が生じます。二千十五年、初めて直接検出されました。"
         },
         "en": {
           "src": null,
@@ -615,31 +590,26 @@
           "cues": [
             {
               "start": 2,
-              "end": 4.5,
-              "text": "Matter and energy relate to spacetime curvature."
-            },
-            {
-              "start": 4.5,
               "end": 8,
-              "text": "Einstein's field equations express this relationship."
+              "text": "Einstein's field equations link matter and energy to spacetime curvature."
             },
             {
               "start": 8,
               "end": 12,
-              "text": "Freely falling bodies follow spacetime geodesics."
+              "text": "Freely falling bodies follow geodesics."
             },
             {
               "start": 12,
               "end": 19,
-              "text": "Merging black holes can generate gravitational waves."
+              "text": "Merging black holes generate gravitational waves."
             },
             {
               "start": 19,
               "end": 21.8,
-              "text": "In 2015, gravitational waves were first directly detected."
+              "text": "First directly detected in 2015."
             }
           ],
-          "script": "Matter and energy relate to spacetime curvature. Einstein's field equations express this relationship. Freely falling bodies follow spacetime geodesics. Merging black holes can generate gravitational waves. In 2015, gravitational waves were first directly detected."
+          "script": "Einstein's field equations link matter and energy to spacetime curvature. Freely falling bodies follow geodesics. Merging black holes generate gravitational waves. First directly detected in 2015."
         }
       }
     },

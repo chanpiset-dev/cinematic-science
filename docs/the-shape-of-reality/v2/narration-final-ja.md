@@ -1,6 +1,6 @@
-# Final editorial narration — ja (2.0G)
+# Editorial narration — ja (2.4B)
 
-Jarnathan / ElevenLabs v4; not recorded. Timing subject to actual speech; rights and costs pending. Display captions are in timeline.json and VTT.
+Not recorded. Timing remains provisional.
 
 ## 01 · 0–12s
 
@@ -28,11 +28,11 @@ Jarnathan / ElevenLabs v4; not recorded. Timing subject to actual speech; rights
 
 ## 07 · 107–134s
 
-遠くの銀河から光が届きます。途中の天体の重力で、光の経路が曲がります。同じ銀河が複数の像に見えます。銀河、レンズ天体、観測者が一直線に近づきます。対称なレンズでは、完全に揃うと像が輪になります。アインシュタインリングです。さらに強い重力場、ブラックホールへ。事象の地平面の内側からは光も逃げられません。暗いシャドウは地平面そのものではありません。
+遠くの銀河から光が届きます。途中の天体の重力で、光が曲がります。同じ銀河が複数の像に見えます。対称なレンズで三者が一直線に並ぶと、アインシュタインリングが現れます。さらに強い重力場、ブラックホールへ。地平面の内側から光は逃げられません。シャドウは地平面とは異なります。
 
 ## 08 · 134–156s
 
-物質やエネルギーは時空の曲率と関係します。この関係を表すのが、アインシュタイン方程式です。自由落下する物体は、時空の測地線に沿って運動します。ブラックホールの合体などで重力波が生じます。二千十五年、重力波が初めて直接検出されました。
+物質・エネルギーと時空の曲率を結ぶ、アインシュタイン方程式。自由落下する物体は測地線を進みます。ブラックホールの合体で、重力波が生じます。二千十五年、初めて直接検出されました。
 
 ## 09 · 156–165s
 

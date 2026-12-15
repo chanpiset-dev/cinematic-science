@@ -15,7 +15,7 @@
   "progress": "Timeline",
   "preview": "VISUAL PREVIEW • NARRATION PENDING",
   "missing": "Bilingual captions use provisional timing. Narration is not recorded.",
-  "audioError": "Narration unavailable. Continuing with captions.",
+  "audioError": "Audio failed. Retry or turn VO off and resume.",
   "loading": "Loading",
   "scene": [
     "The Shape of Reality",
@@ -28,5 +28,11 @@
     "The Equation of Reality",
     "The Shape of Reality"
   ],
-  "science": "Illustration, not observational imagery"
+  "science": "Illustration, not observational imagery",
+  "testPreview": "AUDIO SYNC TEST • SYNTHETIC TONES",
+  "testNotice": "Synthetic tones follow caption timings; these are not narration.",
+  "testVoice": "Test audio",
+  "normalPreview": "Normal visual preview",
+  "musicLevel": "Music volume",
+  "voiceLevel": "Voice volume"
 }
