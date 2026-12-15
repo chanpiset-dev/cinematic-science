@@ -1,5 +1,5 @@
 {
-  "version": "2.0-preview",
+  "version": "2.0b-preview",
   "narration": {
     "model": "speech/elevenlabs-v4",
     "voice": "Jarnathan",
@@ -8,6 +8,7 @@
     "consumedCredits": 0
   },
   "captionTiming": "editorial estimate, not verified against speech",
-  "music": "Original procedural Web Audio synthesis; no external music",
-  "visuals": "Original procedural Canvas2D; black hole artistic illustration, lens thin point mass approximation"
+  "music": "Original harmonic sample-style piano and bowed-string synthesis; no external recording",
+  "visuals": "Original Canvas2D; opaque sphere; numerical Schwarzschild null-ray disk image with artistic emissivity, no observed image",
+  "math": "KaTeX 0.16.22 CDN pinned by SRI, native MathML fallback"
 }
