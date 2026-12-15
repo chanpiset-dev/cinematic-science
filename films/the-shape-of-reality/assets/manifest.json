@@ -1,13 +1,13 @@
 {
-  "version": "2.0e-preview",
+  "version": "2.0g-preview",
   "narration": {
     "model": "speech/elevenlabs-v4",
     "voice": "Jarnathan",
     "status": "not generated; rights and eligibility not established",
-    "estimatedCredits": 64,
+    "estimatedCredits": null,
     "consumedCredits": 0
   },
-  "captionTiming": "editorial estimate, not verified against speech",
+  "captionTiming": "Final editorial script v2.0G; actual speech alignment and listening pending",
   "music": "Original harmonic sample-style piano and bowed-string synthesis; no external recording",
   "visuals": "Original Canvas2D; 480x280 numerical Schwarzschild disk, harmonized palette, artistic emissivity. Curvature surfaces and paths simplified.",
   "math": "KaTeX 0.16.22 CDN pinned by SRI, native MathML fallback",

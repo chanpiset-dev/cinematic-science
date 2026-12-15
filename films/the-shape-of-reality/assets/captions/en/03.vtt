@@ -1,15 +1,23 @@
 WEBVTT
 
-NOTE Editorial timings; narration not recorded.
+NOTE Final editorial script; exact audio timing pending recording.
 
 1
-00:00:00.400 --> 00:00:07.000
-Rolling a plane into a cylinder preserves local distances.
+00:00:00.400 --> 00:00:03.600
+Roll a plane into a cylinder.
 
 2
-00:00:07.000 --> 00:00:13.000
-A metric defines distances; geodesics generalize straight lines.
+00:00:03.600 --> 00:00:07.000
+Local distances are preserved; intrinsic curvature is zero.
 
 3
+00:00:07.000 --> 00:00:10.000
+A metric defines spatial distances.
+
+4
+00:00:10.000 --> 00:00:13.000
+Geodesics generalize straight lines.
+
+5
 00:00:13.000 --> 00:00:16.700
 Now consider light and time.

@@ -1,5 +1,5 @@
 {
-  "version": "2.0e-preview",
+  "version": "2.0g-preview",
   "totalDurationSec": 165,
   "captionTiming": "estimated editorial cues, not speech-synchronized",
   "scenes": [
@@ -80,7 +80,7 @@
             {
               "start": 8,
               "end": 11,
-              "text": "平行な直線は交わりません。"
+              "text": "平面の平行線は交わりません。"
             },
             {
               "start": 11,
@@ -88,7 +88,7 @@
               "text": "では、球面では？"
             }
           ],
-          "script": "三つの点を直線で結ぶと、三角形になります。平面では、内角の和は百八十度です。平行な直線は交わりません。では、球面では？"
+          "script": "三つの点を直線で結ぶと、三角形になります。平面では、内角の和は百八十度です。平面の平行線は交わりません。では、球面では？"
         },
         "en": {
           "src": null,
@@ -98,17 +98,17 @@
             {
               "start": 0.3,
               "end": 5,
-              "text": "Join three points with straight lines to form a triangle."
+              "text": "Join three points to form a triangle."
             },
             {
               "start": 5.2,
               "end": 8,
-              "text": "On a plane, the angles sum to 180°."
+              "text": "On a plane, the angles sum to 180 degrees."
             },
             {
               "start": 8,
               "end": 11,
-              "text": "Parallel lines never meet."
+              "text": "Parallel lines on a plane never meet."
             },
             {
               "start": 11,
@@ -116,7 +116,7 @@
               "text": "What about on a sphere?"
             }
           ],
-          "script": "Join three points with straight lines to form a triangle. On a plane, the angles sum to 180°. Parallel lines never meet. What about on a sphere?"
+          "script": "Join three points to form a triangle. On a plane, the angles sum to 180 degrees. Parallel lines on a plane never meet. What about on a sphere?"
         }
       }
     },
@@ -140,12 +140,12 @@
             {
               "start": 0.4,
               "end": 5,
-              "text": "球面では、赤道と2本の経線を結びます。"
+              "text": "球面上で、赤道と2本の経線を辺にします。"
             },
             {
               "start": 5,
               "end": 9,
-              "text": "3つの直角を持つ三角形。内角の和は270°です。"
+              "text": "この三角形の内角の和は270°です。"
             },
             {
               "start": 9,
@@ -155,10 +155,10 @@
             {
               "start": 17,
               "end": 20.7,
-              "text": "幾何学は空間の曲率によって変わります。"
+              "text": "内角の和は空間の曲率と関係します。"
             }
           ],
-          "script": "球面では、赤道と二本の経線を結びます。三つの直角を持つ三角形。内角の和は二百七十度です。双曲幾何学では、内角の和は百八十度より小さくなります。幾何学は空間の曲率によって変わります。"
+          "script": "球面上で、赤道と二本の経線を辺にします。この三角形の内角の和は二百七十度です。双曲幾何学では、内角の和は百八十度より小さくなります。内角の和は空間の曲率と関係します。"
         },
         "en": {
           "src": null,
@@ -168,25 +168,25 @@
             {
               "start": 0.4,
               "end": 5,
-              "text": "On a sphere, join the equator and two meridians."
+              "text": "On a sphere, use the equator and two meridians."
             },
             {
               "start": 5,
               "end": 9,
-              "text": "Three right angles: a total of 270°."
+              "text": "This triangle has a total of 270 degrees."
             },
             {
               "start": 9,
               "end": 16.9,
-              "text": "In hyperbolic geometry, the sum is less than 180°."
+              "text": "In hyperbolic geometry, the angle sum is less than 180 degrees."
             },
             {
               "start": 17,
               "end": 20.7,
-              "text": "Curvature changes geometry."
+              "text": "The angle sum reflects curvature."
             }
           ],
-          "script": "On a sphere, join the equator and two meridians. Three right angles: a total of 270°. In hyperbolic geometry, the sum is less than 180°. Curvature changes geometry."
+          "script": "On a sphere, use the equator and two meridians. This triangle has a total of 270 degrees. In hyperbolic geometry, the angle sum is less than 180 degrees. The angle sum reflects curvature."
         }
       }
     },
@@ -208,21 +208,31 @@
           "cues": [
             {
               "start": 0.4,
+              "end": 3.6,
+              "text": "平面を円筒状に丸めます。"
+            },
+            {
+              "start": 3.6,
               "end": 7,
-              "text": "平面を円筒状に丸めても、局所的な距離は変わりません。"
+              "text": "局所的な距離は変わらず、内在的曲率は0です。"
             },
             {
               "start": 7,
+              "end": 10,
+              "text": "計量は空間の距離を定めます。"
+            },
+            {
+              "start": 10,
               "end": 13,
-              "text": "計量は距離を定め、測地線は直線を一般化します。"
+              "text": "測地線は直線を一般化します。"
             },
             {
               "start": 13,
               "end": 16.7,
-              "text": "次は、光の運動と時間を考えましょう。"
+              "text": "次は、光と時間を考えましょう。"
             }
           ],
-          "script": "平面を円筒状に丸めても、局所的な距離は変わりません。計量は距離を定め、測地線は直線を一般化します。次は、光の運動と時間を考えましょう。"
+          "script": "平面を円筒状に丸めます。局所的な距離は変わらず、内在的曲率はゼロです。計量は空間の距離を定めます。測地線は直線を一般化します。次は、光と時間を考えましょう。"
         },
         "en": {
           "src": null,
@@ -231,13 +241,23 @@
           "cues": [
             {
               "start": 0.4,
+              "end": 3.6,
+              "text": "Roll a plane into a cylinder."
+            },
+            {
+              "start": 3.6,
               "end": 7,
-              "text": "Rolling a plane into a cylinder preserves local distances."
+              "text": "Local distances are preserved; intrinsic curvature is zero."
             },
             {
               "start": 7,
+              "end": 10,
+              "text": "A metric defines spatial distances."
+            },
+            {
+              "start": 10,
               "end": 13,
-              "text": "A metric defines distances; geodesics generalize straight lines."
+              "text": "Geodesics generalize straight lines."
             },
             {
               "start": 13,
@@ -245,7 +265,7 @@
               "text": "Now consider light and time."
             }
           ],
-          "script": "Rolling a plane into a cylinder preserves local distances. A metric defines distances; geodesics generalize straight lines. Now consider light and time."
+          "script": "Roll a plane into a cylinder. Local distances are preserved; intrinsic curvature is zero. A metric defines spatial distances. Geodesics generalize straight lines. Now consider light and time."
         }
       }
     },
@@ -270,35 +290,40 @@
             {
               "start": 0.2,
               "end": 5,
-              "text": "真空中で光を放つと、一定の速さで周囲に広がります。"
+              "text": "平坦な時空で、光を一点から放ちます。"
             },
             {
               "start": 5,
               "end": 11,
-              "text": "各時刻の円形の波面を、時間軸に沿って重ねます。"
+              "text": "空間を2次元で描き、波面を時間軸に重ねます。"
             },
             {
               "start": 11,
               "end": 14,
-              "text": "この円錐状の構造が、光円錐です。"
+              "text": "これが光円錐です。"
             },
             {
               "start": 14,
+              "end": 16.5,
+              "text": "放たれた光は未来の円錐の表面を進みます。"
+            },
+            {
+              "start": 16.5,
               "end": 18,
-              "text": "光は円錐の表面を進み、物体の世界線は内側を進みます。"
+              "text": "物体の世界線は内側です。"
             },
             {
               "start": 18,
               "end": 21,
-              "text": "頂点から円錐の外側には、因果的な影響は届きません。"
+              "text": "外側には、この点から影響が届きません。"
             },
             {
               "start": 21,
               "end": 23.8,
-              "text": "次は、重力のある時空へ考えを広げます。"
+              "text": "では、重力がある場合は？"
             }
           ],
-          "script": "真空中で光を放つと、一定の速さで周囲に広がります。各時刻の円形の波面を、時間軸に沿って重ねます。この円錐状の構造が、光円錐です。光は円錐の表面を進み、物体の世界線は内側を進みます。頂点から円錐の外側には、因果的な影響は届きません。次は、重力のある時空へ考えを広げます。"
+          "script": "平坦な時空で、光を一点から放ちます。空間を二次元で描き、波面を時間軸に重ねます。これが光円錐です。放たれた光は未来の円錐の表面を進みます。物体の世界線は内側です。外側には、この点から影響が届きません。では、重力がある場合は？"
         },
         "en": {
           "src": null,
@@ -308,35 +333,40 @@
             {
               "start": 0.2,
               "end": 5,
-              "text": "In vacuum, light spreads at a constant speed."
+              "text": "Imagine a flash of light in flat spacetime."
             },
             {
               "start": 5,
               "end": 11,
-              "text": "Stack the circular wavefronts along the time axis."
+              "text": "In two spatial dimensions, stack wavefronts along time."
             },
             {
               "start": 11,
               "end": 14,
-              "text": "This structure is called a light cone."
+              "text": "This is a light cone."
             },
             {
               "start": 14,
+              "end": 16.5,
+              "text": "The flash follows the future cone's surface."
+            },
+            {
+              "start": 16.5,
               "end": 18,
-              "text": "Light travels on the cone; massive objects follow paths inside it."
+              "text": "Matter moves inside it."
             },
             {
               "start": 18,
               "end": 21,
-              "text": "No causal signal from the vertex can reach outside the cone."
+              "text": "No signal from this event reaches outside."
             },
             {
               "start": 21,
               "end": 23.8,
-              "text": "Next, consider spacetime in the presence of gravity."
+              "text": "What changes with gravity?"
             }
           ],
-          "script": "In vacuum, light spreads at a constant speed. Stack the circular wavefronts along the time axis. This structure is called a light cone. Light travels on the cone; massive objects follow paths inside it. No causal signal from the vertex can reach outside the cone. Next, consider spacetime in the presence of gravity."
+          "script": "Imagine a flash of light in flat spacetime. In two spatial dimensions, stack wavefronts along time. This is a light cone. The flash follows the future cone's surface. Matter moves inside it. No signal from this event reaches outside. What changes with gravity?"
         }
       }
     },
@@ -363,16 +393,21 @@
             },
             {
               "start": 8,
+              "end": 11,
+              "text": "同じ物体の軌道を、時間とともに描きます。"
+            },
+            {
+              "start": 11,
               "end": 14,
-              "text": "自由落下する物体は時空の測地線に沿って運動します。"
+              "text": "この軌跡が世界線です。"
             },
             {
               "start": 14,
               "end": 18.8,
-              "text": "光の経路も変わります。"
+              "text": "自由落下や光の運動は、時空の幾何学に従います。"
             }
           ],
-          "script": "一般相対性理論では、物質やエネルギーと時空の曲率が関係します。自由落下する物体は時空の測地線に沿って運動します。光の経路も変わります。"
+          "script": "一般相対性理論では、物質やエネルギーと時空の曲率が関係します。同じ物体の軌道を、時間とともに描きます。この軌跡が世界線です。自由落下や光の運動は、時空の幾何学に従います。"
         },
         "en": {
           "src": null,
@@ -386,16 +421,21 @@
             },
             {
               "start": 8,
+              "end": 11,
+              "text": "Track the same orbit through time."
+            },
+            {
+              "start": 11,
               "end": 14,
-              "text": "Freely falling objects follow spacetime geodesics."
+              "text": "This path is its worldline."
             },
             {
               "start": 14,
               "end": 18.8,
-              "text": "Light paths change too."
+              "text": "Free fall and light follow spacetime geometry."
             }
           ],
-          "script": "General relativity relates matter and energy to spacetime curvature. Freely falling objects follow spacetime geodesics. Light paths change too."
+          "script": "General relativity relates matter and energy to spacetime curvature. Track the same orbit through time. This path is its worldline. Free fall and light follow spacetime geometry."
         }
       }
     },
@@ -409,6 +449,7 @@
         8,
         11,
         16,
+        17.5,
         18.5,
         24
       ],
@@ -421,40 +462,50 @@
             {
               "start": 0.2,
               "end": 3.5,
-              "text": "遠くの銀河から、光が届きます。"
+              "text": "遠くの銀河から光が届きます。"
             },
             {
               "start": 3.5,
               "end": 8,
-              "text": "途中に質量の大きな天体があると、光の経路が曲がります。"
+              "text": "途中の天体の重力で、光の経路が曲がります。"
             },
             {
               "start": 8,
               "end": 11,
-              "text": "観測者には、同じ銀河が複数の像として見えます。"
+              "text": "同じ銀河が複数の像に見えます。"
             },
             {
               "start": 11,
+              "end": 13.5,
+              "text": "銀河、レンズ天体、観測者が一直線に近づきます。"
+            },
+            {
+              "start": 13.5,
               "end": 16,
-              "text": "3者がほぼ一直線に並ぶと、像は輪に近づきます。"
+              "text": "対称なレンズでは、完全に揃うと像が輪になります。"
             },
             {
               "start": 16,
-              "end": 18.5,
-              "text": "これが重力レンズ効果です。"
+              "end": 17.5,
+              "text": "アインシュタインリングです。"
             },
             {
-              "start": 18.5,
-              "end": 23,
-              "text": "ブラックホールの近くでは、光がさらに大きく曲がります。"
+              "start": 17.5,
+              "end": 21,
+              "text": "さらに強い重力場、ブラックホールへ。"
             },
             {
-              "start": 23,
+              "start": 21,
+              "end": 24.2,
+              "text": "事象の地平面の内側からは光も逃げられません。"
+            },
+            {
+              "start": 24.2,
               "end": 26.8,
-              "text": "事象の地平面の内側からは、光さえ逃れられません。"
+              "text": "暗いシャドウは地平面そのものではありません。"
             }
           ],
-          "script": "遠くの銀河から、光が届きます。途中に質量の大きな天体があると、光の経路が曲がります。観測者には、同じ銀河が複数の像として見えます。三者がほぼ一直線に並ぶと、像は輪に近づきます。これが重力レンズ効果です。ブラックホールの近くでは、光がさらに大きく曲がります。事象の地平面の内側からは、光さえ逃れられません。"
+          "script": "遠くの銀河から光が届きます。途中の天体の重力で、光の経路が曲がります。同じ銀河が複数の像に見えます。銀河、レンズ天体、観測者が一直線に近づきます。対称なレンズでは、完全に揃うと像が輪になります。アインシュタインリングです。さらに強い重力場、ブラックホールへ。事象の地平面の内側からは光も逃げられません。暗いシャドウは地平面そのものではありません。"
         },
         "en": {
           "src": null,
@@ -469,35 +520,45 @@
             {
               "start": 3.5,
               "end": 8,
-              "text": "A massive object along the way bends the light paths."
+              "text": "A foreground mass bends the light paths."
             },
             {
               "start": 8,
               "end": 11,
-              "text": "The observer can see multiple images of the same galaxy."
+              "text": "One galaxy appears as multiple images."
             },
             {
               "start": 11,
+              "end": 13.5,
+              "text": "The source, lens and observer approach alignment."
+            },
+            {
+              "start": 13.5,
               "end": 16,
-              "text": "Near perfect alignment, the images approach a ring."
+              "text": "For a symmetric lens, exact alignment forms a ring."
             },
             {
               "start": 16,
-              "end": 18.5,
-              "text": "This is gravitational lensing."
+              "end": 17.5,
+              "text": "An Einstein ring."
             },
             {
-              "start": 18.5,
-              "end": 23,
-              "text": "Near a black hole, light bends much more strongly."
+              "start": 17.5,
+              "end": 21,
+              "text": "Now a much stronger field: a black hole."
             },
             {
-              "start": 23,
-              "end": 26.8,
+              "start": 21,
+              "end": 24.2,
               "text": "Inside the event horizon, even light cannot escape."
+            },
+            {
+              "start": 24.2,
+              "end": 26.8,
+              "text": "The shadow is not the horizon itself."
             }
           ],
-          "script": "Light travels from a distant galaxy. A massive object along the way bends the light paths. The observer can see multiple images of the same galaxy. Near perfect alignment, the images approach a ring. This is gravitational lensing. Near a black hole, light bends much more strongly. Inside the event horizon, even light cannot escape."
+          "script": "Light travels from a distant galaxy. A foreground mass bends the light paths. One galaxy appears as multiple images. The source, lens and observer approach alignment. For a symmetric lens, exact alignment forms a ring. An Einstein ring. Now a much stronger field: a black hole. Inside the event horizon, even light cannot escape. The shadow is not the horizon itself."
         }
       }
     },
@@ -522,22 +583,22 @@
             {
               "start": 2,
               "end": 4.5,
-              "text": "物質やエネルギーは時空の幾何学と関係します。"
+              "text": "物質やエネルギーは時空の曲率と関係します。"
             },
             {
               "start": 4.5,
               "end": 8,
-              "text": "アインシュタイン方程式は、その関係を表します。"
+              "text": "この関係を表すのが、アインシュタイン方程式です。"
             },
             {
               "start": 8,
               "end": 12,
-              "text": "時空の幾何学は、自由落下する物体の運動を決めます。"
+              "text": "自由落下する物体は、時空の測地線に沿って運動します。"
             },
             {
               "start": 12,
               "end": 19,
-              "text": "ブラックホールの合体などで、重力波が生じます。"
+              "text": "ブラックホールの合体などで重力波が生じます。"
             },
             {
               "start": 19,
@@ -545,7 +606,7 @@
               "text": "2015年、重力波が初めて直接検出されました。"
             }
           ],
-          "script": "物質やエネルギーは時空の幾何学と関係します。アインシュタイン方程式は、その関係を表します。時空の幾何学は、自由落下する物体の運動を決めます。ブラックホールの合体などで、重力波が生じます。二千十五年、重力波が初めて直接検出されました。"
+          "script": "物質やエネルギーは時空の曲率と関係します。この関係を表すのが、アインシュタイン方程式です。自由落下する物体は、時空の測地線に沿って運動します。ブラックホールの合体などで重力波が生じます。二千十五年、重力波が初めて直接検出されました。"
         },
         "en": {
           "src": null,
@@ -555,7 +616,7 @@
             {
               "start": 2,
               "end": 4.5,
-              "text": "Matter and energy are related to spacetime geometry."
+              "text": "Matter and energy relate to spacetime curvature."
             },
             {
               "start": 4.5,
@@ -565,7 +626,7 @@
             {
               "start": 8,
               "end": 12,
-              "text": "Spacetime geometry governs the motion of freely falling bodies."
+              "text": "Freely falling bodies follow spacetime geodesics."
             },
             {
               "start": 12,
@@ -575,10 +636,10 @@
             {
               "start": 19,
               "end": 21.8,
-              "text": "Gravitational waves were first directly detected in 2015."
+              "text": "In 2015, gravitational waves were first directly detected."
             }
           ],
-          "script": "Matter and energy are related to spacetime geometry. Einstein's field equations express this relationship. Spacetime geometry governs the motion of freely falling bodies. Merging black holes can generate gravitational waves. Gravitational waves were first directly detected in 2015."
+          "script": "Matter and energy relate to spacetime curvature. Einstein's field equations express this relationship. Freely falling bodies follow spacetime geodesics. Merging black holes can generate gravitational waves. In 2015, gravitational waves were first directly detected."
         }
       }
     },

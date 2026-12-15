@@ -1,6 +1,6 @@
 WEBVTT
 
-NOTE Editorial timing; narration not recorded.
+NOTE Final editorial script; exact audio timing pending recording.
 
 1
 00:00:00.200 --> 00:00:03.500
@@ -8,24 +8,32 @@ Light travels from a distant galaxy.
 
 2
 00:00:03.500 --> 00:00:08.000
-A massive object along the way bends the light paths.
+A foreground mass bends the light paths.
 
 3
 00:00:08.000 --> 00:00:11.000
-The observer can see multiple images of the same galaxy.
+One galaxy appears as multiple images.
 
 4
-00:00:11.000 --> 00:00:16.000
-Near perfect alignment, the images approach a ring.
+00:00:11.000 --> 00:00:13.500
+The source, lens and observer approach alignment.
 
 5
-00:00:16.000 --> 00:00:18.500
-This is gravitational lensing.
+00:00:13.500 --> 00:00:16.000
+For a symmetric lens, exact alignment forms a ring.
 
 6
-00:00:18.500 --> 00:00:23.000
-Near a black hole, light bends much more strongly.
+00:00:16.000 --> 00:00:17.500
+An Einstein ring.
 
 7
-00:00:23.000 --> 00:00:26.800
+00:00:17.500 --> 00:00:21.000
+Now a much stronger field: a black hole.
+
+8
+00:00:21.000 --> 00:00:24.200
 Inside the event horizon, even light cannot escape.
+
+9
+00:00:24.200 --> 00:00:26.800
+The shadow is not the horizon itself.
