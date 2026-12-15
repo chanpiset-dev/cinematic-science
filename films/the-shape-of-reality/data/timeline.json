@@ -1,6 +1,6 @@
 {
-  "version": "2.0b-preview",
-  "totalDurationSec": 160,
+  "version": "2.0c-ending-preview",
+  "totalDurationSec": 165,
   "captionTiming": "estimated editorial cues, not speech-synchronized",
   "scenes": [
     {
@@ -499,10 +499,14 @@
     {
       "id": "08",
       "startSec": 150,
-      "durationSec": 10,
+      "durationSec": 15,
       "shotCues": [
         0,
-        4
+        2.8,
+        5.3,
+        7.6,
+        9.8,
+        12
       ],
       "narration": {
         "ja": {
@@ -511,17 +515,22 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 0.45,
-              "end": 3.931,
-              "text": "三角形からブラックホールまで。"
+              "start": 0.55,
+              "end": 5.3,
+              "text": "平らな空間から、曲がった空間へ。"
             },
             {
-              "start": 3.931,
-              "end": 9.5,
-              "text": "幾何学は、宇宙の姿を理解するための言葉なのです。"
+              "start": 5.3,
+              "end": 9.8,
+              "text": "そして、時空の幾何学から重力へ。"
+            },
+            {
+              "start": 9.8,
+              "end": 13.7,
+              "text": "幾何学は、宇宙の姿を理解するための言葉です。"
             }
           ],
-          "script": "三角形からブラックホールまで。幾何学は、宇宙の姿を理解するための言葉なのです。"
+          "script": "平らな空間から、曲がった空間へ。そして、時空の幾何学から重力へ。幾何学は、宇宙の姿を理解するための言葉です。"
         },
         "en": {
           "src": null,
@@ -529,17 +538,22 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 0.45,
-              "end": 8.048,
-              "text": "From triangles to black holes, geometry gives us a way to understand"
+              "start": 0.55,
+              "end": 5.3,
+              "text": "From flat geometry to curved space."
             },
             {
-              "start": 8.048,
-              "end": 9.5,
-              "text": "the universe."
+              "start": 5.3,
+              "end": 9.8,
+              "text": "From spacetime geometry to gravity."
+            },
+            {
+              "start": 9.8,
+              "end": 13.7,
+              "text": "Geometry helps us understand the universe."
             }
           ],
-          "script": "From triangles to black holes, geometry gives us a way to understand the universe."
+          "script": "From flat geometry to curved space. From spacetime geometry to gravity. Geometry helps us understand the universe."
         }
       }
     }

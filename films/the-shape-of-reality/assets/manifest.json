@@ -1,5 +1,5 @@
 {
-  "version": "2.0b-preview",
+  "version": "2.0c-ending-preview",
   "narration": {
     "model": "speech/elevenlabs-v4",
     "voice": "Jarnathan",
@@ -10,5 +10,6 @@
   "captionTiming": "editorial estimate, not verified against speech",
   "music": "Original harmonic sample-style piano and bowed-string synthesis; no external recording",
   "visuals": "Original Canvas2D; opaque sphere; numerical Schwarzschild null-ray disk image with artistic emissivity, no observed image",
-  "math": "KaTeX 0.16.22 CDN pinned by SRI, native MathML fallback"
+  "math": "KaTeX 0.16.22 CDN pinned by SRI, native MathML fallback",
+  "ending": "Reuses existing procedural geometry and numerical black-hole model; graphical match cuts not physical transformations"
 }
