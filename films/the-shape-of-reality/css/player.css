@@ -25,3 +25,15 @@
 .science{bottom:clamp(175px,25vh,220px);font-size:10px;max-width:84vw}
 .equation-scene .science{display:none}
 @media(max-width:480px){.chapter-label{top:62px}.formula.paired{top:28%}.formula.paired #math{font-size:clamp(12px,4.1vw,18px)}.formula.angle{bottom:155px}.captions{bottom:100px;font-size:14px}.science{bottom:166px}}
+
+/* Final safe areas: formula and picture use measured caption and footer rectangles. */
+.formula.angle{top:auto;bottom:auto;transform:translateX(-50%);line-height:1.12;padding:2px 8px;background:transparent}
+.formula.angle #math{font-size:clamp(17px,2.3vw,30px);line-height:1.12}
+.formula.angle .katex-display,.formula.paired .katex-display{margin:0}
+.formula.paired{transform:translateX(-50%);top:auto;line-height:1.15}
+.formula.paired #math{font-size:clamp(15px,2.7vw,34px);line-height:1.15}
+.captions{bottom:calc(max(10px,env(safe-area-inset-bottom)) + 76px);padding:6px 12px;line-height:1.4}
+#info{min-width:32px;padding:4px 7px;font-size:13px;color:#c6d3df}
+#filmInfo{position:absolute;z-index:6;top:58px;right:12px;width:min(420px,calc(100% - 24px));max-height:65dvh;overflow:auto;border:1px solid #60778c;background:#0b1420f5;border-radius:9px;padding:16px;font-size:13px;line-height:1.6;color:#d7e1ec}#filmInfo[hidden]{display:none}#filmInfo p{margin:0 0 10px}#filmInfo button{min-height:32px}
+@media(max-width:480px){.formula.paired #math{font-size:clamp(12px,4vw,18px)}.formula.angle #math{font-size:clamp(16px,5vw,22px)}.captions{bottom:calc(max(10px,env(safe-area-inset-bottom)) + 72px);font-size:14px}}
+@media(max-height:440px) and (orientation:landscape){.chapter-label{top:45px}.chapter-label h2{font-size:17px;margin:1px 0}.chapter-label span{font-size:9px}.captions{bottom:70px;font-size:13px;padding:3px 8px}.formula.angle #math{font-size:17px}.formula.paired #math{font-size:18px}.controls button{min-height:32px}.time input{height:21px}}
