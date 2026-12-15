@@ -29,7 +29,7 @@ if(stage===0){
  alpha(c,1-k,()=>{label(c,L(v,"干渉計（模式図）","INTERFEROMETER SCHEMATIC"),20,20,17);label(c,"2015",20,65,42,gold);label(c,L(v,"重力波の初直接検出","FIRST DIRECT DETECTION"),20,111,17,blue)});
  alpha(c,k*.65,()=>flatGrid(c,0,.79));
  const a=blend([-170,-115],plane[0],k),b=blend([-170,120],plane[1],k),z=blend([170,-115],plane[2],k);
- line(c,[b,a,z],gold,mix(2,3,k));if(close>0)line(c,[z,blend(z,b,close)],gold,3);
+ alpha(c,1-k,()=>line(c,[b,a,z],"#8ea6bf",9));line(c,[b,a,z],gold,mix(2,3,k));if(close>0)line(c,[z,blend(z,b,close)],gold,3);
  for(const pt of [a,b,z])dot(c,...pt,4,blue);
  alpha(c,smooth(t,1.7,2.2),()=>{label(c,"180°",35,-12,28,gold);shotText(c,v,"平面の幾何学","EUCLIDEAN GEOMETRY")});return
 }

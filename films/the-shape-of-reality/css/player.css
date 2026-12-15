@@ -11,3 +11,5 @@
 #endingTitle p{font-size:clamp(12px,1.7vw,21px);color:#b6c5d5;margin:9px 0 0}
 @media(max-width:480px){.formula.finale{top:40%}.formula.finale #math{font-size:clamp(15px,5vw,23px)}#endingTitle{margin-top:20px}}
 @media(max-height:440px){.formula.finale #math{font-size:22px}#endingTitle{margin-top:10px}#endingTitle h2{font-size:28px}#endingTitle p{font-size:12px}}
+
+#film.end-title .chapter-label{opacity:0}.formula:not(.angle) #math{font-size:clamp(18px,3.5vw,44px)}.formula.finale #math{font-size:clamp(17px,3.2vw,40px)}.formula #mathlabels span{border-top:0}@media(max-width:480px){.formula:not(.angle) #math{font-size:clamp(14px,4.3vw,22px)}.formula.finale #math{font-size:clamp(14px,4.1vw,21px)}}
