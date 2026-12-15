@@ -1,0 +1,21 @@
+# Phase 2.4B — Audio Integration Engine
+
+Base: 73c5da4b6395b7f7dfc0b1a608531e6b7d2b2542. Runtime: 19be82ffac377af0a8592d299eb9a518b7b4a393. Preview https://cinematic-science-qwp3v7p9l-piset.vercel.app (dpl_UX4cXds7R83mHW2R8RTaaJ2kSTs8, READY, target null). Test mode: same URL with ?audio-test=1. No production merge or deploy. No external speech/music generation, zero external voice-generation credits. Vercel usage is subject to account quota; no billing statement inspected.
+
+## Implementation
+- Original score routes through musicGain -> duckGain -> master; decoded narration through independent voiceGain -> master. Defaults music 75%, voice 100%, master 80%. Compressor retained, not a measured mastering result. Duck target .35, 150 ms attack, 450 ms release, 150 ms anticipation and short-gap bridge; affects sustained notes. Separate mute toggles and two sliders in the information panel.
+- Film clock drives scene/audio offset and language-specific cues; cancellable fetch/decode, scene/language token, stale-result guard, time recalculation after loading, offsets, drift correction above 150 ms, explicit pause on load error. Score is not stopped on language change; pause/seek stops both. Resuming reconstructs score from current beat, not sample-exact sustained-note reconstruction. AudioContext unlock even if music disabled and voice enabled.
+- Normal preview has 18 null narration sources and disabled VO; test mode explicitly labeled, generates low-amplitude original non-speech tones in AudioBuffers at cue intervals (JA 330 Hz, EN 440 Hz), not narration, no remote generation or raw media assets. No service/account actions. Jarnathan remains a creative reference only; adult eligibility and publication rights gate unchanged.
+- Chapter 7 and 8 scripts shortened, retained source/lens/observer, symmetric lens, exact alignment, event horizon/shadow, field equations, geodesics, gravitational waves and 2015 fact. The Einstein ring name remains in on-screen label; Japanese voice line uses the shorter '輪'. 165s duration, visual modules unchanged. VTT and timeline checked for all four changed tracks; script docs updated. Timing provisional, not actual speech duration.
+- Chapter 7 ja: 135 chars, 26.6s cue windows, 305 chars/min.
+- Chapter 7 en: 303 chars, 50 words, 26.6s cue windows, 113 words/min.
+- Chapter 8 ja: 88 chars, 19.8s cue windows, 267 chars/min.
+- Chapter 8 en: 196 chars, 26 words, 19.8s cue windows, 79 words/min.
+
+## Evidence
+- First audio unit test found synchronous end-handler race; fixed by detaching handler and clearing current source before stop. Fresh clone of final SHA verified. Node core, Schwarzschild, story timing, worldline/lens, safe bounds and new audio tests passed (cmd_fcee7e18827e4551b4e06707f5db). Mock tests cover graph routing, gain independence, tone signal and silence, ducking, cancellation/offset, drift, language race, fetch failure.
+- Real headless Chromium local HTTP from final cloned source (cmd_0868b7890eaf4b6eb6b6826fef43): Japanese and English test mode, audio context running, captions, music mute while voice remains active, voice mute, pause/time hold, seek while paused, resume, rapid cross-chapter seek, volume sliders, 390x844 mobile viewport, end/replay, normal preview no test voice, no JS errors. Internal clock offsets at three sampled states: JA 28.8 ms, EN 22.5 ms, rapid seek 5.6 ms. These are sampled internal source-clock differences, not measured acoustic latency or full-film synchronization accuracy. No subjective listening, real narration decoding test with actual media (loader tested with mocks), Safari/device or full 165s continuous playback, screenshot layout regression across all viewports, or loudness/true-peak measurements. Deployed page playback not directly tested.
+- Preview contains 47 runtime files; 35 unchanged references from prior preview by matching Git blob, 12 changed inlined files verified by Git blob metadata and byte count. READY target null; no production aliases requested.
+
+## Next
+Use the test mode to review operation. Actual narration remains absent. Next audio phase may use only age-appropriate permitted source, e.g. original recording or local eligible TTS, verify rights, natural speech durations, cue alignment, audible mix and device compatibility before publication. No full voice generation authorized here.
