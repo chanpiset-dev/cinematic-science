@@ -1,23 +1,19 @@
 WEBVTT
 
-NOTE Editorial preview cues; no narration audio.
+NOTE Provisional captions; narration not recorded.
 
 1
-00:00:01.000 --> 00:00:04.456
-Curvature can be measured from within a surface.
+00:00:00.450 --> 00:00:06.492
+Roll a flat sheet into a cylinder and its local distances remain
 
 2
-00:00:04.456 --> 00:00:09.856
-Roll a flat sheet into a cylinder, and its local intrinsic distances remain
-
-3
-00:00:09.856 --> 00:00:10.720
+00:00:06.492 --> 00:00:07.436
 unchanged.
 
-4
-00:00:10.720 --> 00:00:15.184
+3
+00:00:07.436 --> 00:00:13.290
 A metric defines lengths; geodesics generalize straight lines.
 
-5
-00:00:15.184 --> 00:00:19.000
-Together they help us describe the geometry of space.
+4
+00:00:13.290 --> 00:00:16.500
+These describe intrinsic geometry.

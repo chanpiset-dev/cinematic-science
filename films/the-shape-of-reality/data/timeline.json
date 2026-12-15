@@ -1,16 +1,16 @@
 {
-  "version": "2.0-preview",
-  "totalDurationSec": 192,
+  "version": "2.0b-preview",
+  "totalDurationSec": 160,
   "captionTiming": "estimated editorial cues, not speech-synchronized",
   "scenes": [
     {
       "id": "00",
       "startSec": 0,
-      "durationSec": 16,
+      "durationSec": 12,
       "shotCues": [
         0,
-        4,
-        10
+        3,
+        7
       ],
       "narration": {
         "ja": {
@@ -19,17 +19,17 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 7.604,
-              "text": "空間と時間は、どんな性質を持っているのでしょうか。"
+              "start": 0.45,
+              "end": 7.027,
+              "text": "宇宙の空間と時間は、どんな性質を持つのでしょうか。"
             },
             {
-              "start": 7.604,
-              "end": 15,
-              "text": "その答えを探るため、まずは身近な幾何学から始めましょう。"
+              "start": 7.027,
+              "end": 11.5,
+              "text": "まず、幾何学から考えてみましょう。"
             }
           ],
-          "script": "空間と時間は、どんな性質を持っているのでしょうか。その答えを探るため、まずは身近な幾何学から始めましょう。"
+          "script": "宇宙の空間と時間は、どんな性質を持つのでしょうか。まず、幾何学から考えてみましょう。"
         },
         "en": {
           "src": null,
@@ -37,34 +37,29 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 4.364,
+              "start": 0.45,
+              "end": 5.317,
               "text": "What is the geometry of the universe?"
             },
             {
-              "start": 4.364,
-              "end": 11.364,
-              "text": "To understand how space and time shape the motion of matter and light, let us"
-            },
-            {
-              "start": 11.364,
-              "end": 15,
-              "text": "begin with something familiar: geometry."
+              "start": 5.317,
+              "end": 11.5,
+              "text": "Let us begin with something familiar: geometry."
             }
           ],
-          "script": "What is the geometry of the universe? To understand how space and time shape the motion of matter and light, let us begin with something familiar: geometry."
+          "script": "What is the geometry of the universe? Let us begin with something familiar: geometry."
         }
       }
     },
     {
       "id": "01",
-      "startSec": 16,
-      "durationSec": 18,
+      "startSec": 12,
+      "durationSec": 14,
       "shotCues": [
         0,
-        5,
-        11,
-        15
+        4,
+        8,
+        11
       ],
       "narration": {
         "ja": {
@@ -73,27 +68,22 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 5.75,
+              "start": 0.45,
+              "end": 6.085,
               "text": "平面では、三角形の内角の和は百八十度。"
             },
             {
-              "start": 5.75,
-              "end": 9,
+              "start": 6.085,
+              "end": 9.941,
               "text": "平行な直線は交わりません。"
             },
             {
-              "start": 9,
+              "start": 9.941,
               "end": 13.5,
-              "text": "これはユークリッド幾何学の世界です。"
-            },
-            {
-              "start": 13.5,
-              "end": 17,
-              "text": "では、空間が曲がっていたら？"
+              "text": "では、曲がった空間では？"
             }
           ],
-          "script": "平面では、三角形の内角の和は百八十度。平行な直線は交わりません。これはユークリッド幾何学の世界です。では、空間が曲がっていたら？"
+          "script": "平面では、三角形の内角の和は百八十度。平行な直線は交わりません。では、曲がった空間では？"
         },
         "en": {
           "src": null,
@@ -101,40 +91,40 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 8.518,
-              "text": "On a plane, the angles of a triangle add up to one hundred and eighty degrees."
+              "start": 0.45,
+              "end": 7.286,
+              "text": "On a plane, the angles of a triangle sum to one hundred and eighty"
             },
             {
-              "start": 8.518,
-              "end": 11.024,
+              "start": 7.286,
+              "end": 8.321,
+              "text": "degrees."
+            },
+            {
+              "start": 8.321,
+              "end": 11.014,
               "text": "Parallel lines never meet."
             },
             {
-              "start": 11.024,
-              "end": 13.627,
-              "text": "This is Euclidean geometry."
-            },
-            {
-              "start": 13.627,
-              "end": 17,
-              "text": "But what if space itself is curved?"
+              "start": 11.014,
+              "end": 13.5,
+              "text": "What if space is curved?"
             }
           ],
-          "script": "On a plane, the angles of a triangle add up to one hundred and eighty degrees. Parallel lines never meet. This is Euclidean geometry. But what if space itself is curved?"
+          "script": "On a plane, the angles of a triangle sum to one hundred and eighty degrees. Parallel lines never meet. What if space is curved?"
         }
       }
     },
     {
       "id": "02",
-      "startSec": 34,
-      "durationSec": 25,
+      "startSec": 26,
+      "durationSec": 21,
       "shotCues": [
         0,
-        7,
+        5,
+        9,
         12,
-        16,
-        22
+        17
       ],
       "narration": {
         "ja": {
@@ -143,27 +133,22 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 9.178,
-              "text": "球面では、赤道と二本の経線で、三つの直角を持つ三角形ができます。"
+              "start": 0.45,
+              "end": 10.316,
+              "text": "球面では、赤道と二本の経線で三つの直角を持つ三角形ができます。"
             },
             {
-              "start": 9.178,
-              "end": 12.5,
-              "text": "内角の和は二百七十度です。"
+              "start": 10.316,
+              "end": 13.817,
+              "text": "内角の和は二百七十度。"
             },
             {
-              "start": 12.5,
-              "end": 18.633,
-              "text": "一方、双曲幾何学では百八十度より小さくなります。"
-            },
-            {
-              "start": 18.633,
-              "end": 24,
-              "text": "幾何学は、空間の曲率によって変わるのです。"
+              "start": 13.817,
+              "end": 20.5,
+              "text": "双曲幾何学では百八十度より小さくなります。"
             }
           ],
-          "script": "球面では、赤道と二本の経線で、三つの直角を持つ三角形ができます。内角の和は二百七十度です。一方、双曲幾何学では百八十度より小さくなります。幾何学は、空間の曲率によって変わるのです。"
+          "script": "球面では、赤道と二本の経線で三つの直角を持つ三角形ができます。内角の和は二百七十度。双曲幾何学では百八十度より小さくなります。"
         },
         "en": {
           "src": null,
@@ -171,44 +156,39 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 7.508,
-              "text": "On a sphere, the equator and two meridians can form a triangle with three"
+              "start": 0.45,
+              "end": 7.304,
+              "text": "On a sphere, the equator and two meridians can form a triangle with"
             },
             {
-              "start": 7.508,
-              "end": 12.411,
-              "text": "right angles: two hundred and seventy degrees in total."
+              "start": 7.304,
+              "end": 12.623,
+              "text": "three right angles: two hundred and seventy degrees."
             },
             {
-              "start": 12.411,
-              "end": 19.097,
-              "text": "In hyperbolic geometry, triangle angles add up to less than one hundred and"
+              "start": 12.623,
+              "end": 19.477,
+              "text": "In hyperbolic geometry, the sum is less than one hundred and eighty"
             },
             {
-              "start": 19.097,
-              "end": 20.434,
-              "text": "eighty degrees."
-            },
-            {
-              "start": 20.434,
-              "end": 24,
-              "text": "Curvature changes the rules of geometry."
+              "start": 19.477,
+              "end": 20.5,
+              "text": "degrees."
             }
           ],
-          "script": "On a sphere, the equator and two meridians can form a triangle with three right angles: two hundred and seventy degrees in total. In hyperbolic geometry, triangle angles add up to less than one hundred and eighty degrees. Curvature changes the rules of geometry."
+          "script": "On a sphere, the equator and two meridians can form a triangle with three right angles: two hundred and seventy degrees. In hyperbolic geometry, the sum is less than one hundred and eighty degrees."
         }
       }
     },
     {
       "id": "03",
-      "startSec": 59,
-      "durationSec": 20,
+      "startSec": 47,
+      "durationSec": 17,
       "shotCues": [
         0,
-        5,
-        9,
-        15
+        4,
+        7,
+        12
       ],
       "narration": {
         "ja": {
@@ -217,27 +197,17 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 4.4,
-              "text": "曲率は、外から見なくても測れます。"
+              "start": 0.45,
+              "end": 7.181,
+              "text": "平面を円筒状に丸めても、局所的な距離は変わりません。"
             },
             {
-              "start": 4.4,
-              "end": 10.6,
-              "text": "平面を円筒状に丸めても、面に沿った局所的な距離は変わりません。"
-            },
-            {
-              "start": 10.6,
-              "end": 14.8,
-              "text": "距離を定める計量と、直線に相当する測地線。"
-            },
-            {
-              "start": 14.8,
-              "end": 19,
-              "text": "この二つが、空間の幾何学を理解する鍵です。"
+              "start": 7.181,
+              "end": 16.5,
+              "text": "距離を定める計量と、直線に相当する測地線から、内在的な幾何学を考えます。"
             }
           ],
-          "script": "曲率は、外から見なくても測れます。平面を円筒状に丸めても、面に沿った局所的な距離は変わりません。距離を定める計量と、直線に相当する測地線。この二つが、空間の幾何学を理解する鍵です。"
+          "script": "平面を円筒状に丸めても、局所的な距離は変わりません。距離を定める計量と、直線に相当する測地線から、内在的な幾何学を考えます。"
         },
         "en": {
           "src": null,
@@ -245,44 +215,39 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 4.456,
-              "text": "Curvature can be measured from within a surface."
+              "start": 0.45,
+              "end": 6.492,
+              "text": "Roll a flat sheet into a cylinder and its local distances remain"
             },
             {
-              "start": 4.456,
-              "end": 9.856,
-              "text": "Roll a flat sheet into a cylinder, and its local intrinsic distances remain"
-            },
-            {
-              "start": 9.856,
-              "end": 10.72,
+              "start": 6.492,
+              "end": 7.436,
               "text": "unchanged."
             },
             {
-              "start": 10.72,
-              "end": 15.184,
+              "start": 7.436,
+              "end": 13.29,
               "text": "A metric defines lengths; geodesics generalize straight lines."
             },
             {
-              "start": 15.184,
-              "end": 19,
-              "text": "Together they help us describe the geometry of space."
+              "start": 13.29,
+              "end": 16.5,
+              "text": "These describe intrinsic geometry."
             }
           ],
-          "script": "Curvature can be measured from within a surface. Roll a flat sheet into a cylinder, and its local intrinsic distances remain unchanged. A metric defines lengths; geodesics generalize straight lines. Together they help us describe the geometry of space."
+          "script": "Roll a flat sheet into a cylinder and its local distances remain unchanged. A metric defines lengths; geodesics generalize straight lines. These describe intrinsic geometry."
         }
       }
     },
     {
       "id": "04",
-      "startSec": 79,
-      "durationSec": 22,
+      "startSec": 64,
+      "durationSec": 18,
       "shotCues": [
         0,
-        5,
-        11,
-        17
+        4,
+        9,
+        14
       ],
       "narration": {
         "ja": {
@@ -291,22 +256,17 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 7.17,
-              "text": "特殊相対性理論では、空間と時間を一つの時空として扱います。"
+              "start": 0.45,
+              "end": 7.89,
+              "text": "特殊相対性理論は空間と時間を時空として扱います。"
             },
             {
-              "start": 7.17,
-              "end": 14.404,
-              "text": "物体の運動は世界線で表され、光円錐は、光が届く範囲の境界を示します。"
-            },
-            {
-              "start": 14.404,
-              "end": 21,
-              "text": "重力のない平坦な時空から、曲がった時空へと考えを広げましょう。"
+              "start": 7.89,
+              "end": 17.5,
+              "text": "物体の運動は世界線で表され、光円錐は因果関係の境界を示します。"
             }
           ],
-          "script": "特殊相対性理論では、空間と時間を一つの時空として扱います。物体の運動は世界線で表され、光円錐は、光が届く範囲の境界を示します。重力のない平坦な時空から、曲がった時空へと考えを広げましょう。"
+          "script": "特殊相対性理論は空間と時間を時空として扱います。物体の運動は世界線で表され、光円錐は因果関係の境界を示します。"
         },
         "en": {
           "src": null,
@@ -314,44 +274,34 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 6.321,
+              "start": 0.45,
+              "end": 7.668,
               "text": "Special relativity combines space and time into spacetime."
             },
             {
-              "start": 6.321,
-              "end": 9.532,
-              "text": "A moving object traces a worldline."
+              "start": 7.668,
+              "end": 10.78,
+              "text": "Objects trace worldlines."
             },
             {
-              "start": 9.532,
-              "end": 14.486,
+              "start": 10.78,
+              "end": 17.5,
               "text": "The light cone marks the boundary of causal influence."
-            },
-            {
-              "start": 14.486,
-              "end": 16.872,
-              "text": "So far, spacetime is flat."
-            },
-            {
-              "start": 16.872,
-              "end": 21,
-              "text": "What changes when gravity enters the picture?"
             }
           ],
-          "script": "Special relativity combines space and time into spacetime. A moving object traces a worldline. The light cone marks the boundary of causal influence. So far, spacetime is flat. What changes when gravity enters the picture?"
+          "script": "Special relativity combines space and time into spacetime. Objects trace worldlines. The light cone marks the boundary of causal influence."
         }
       }
     },
     {
       "id": "05",
-      "startSec": 101,
-      "durationSec": 23,
+      "startSec": 82,
+      "durationSec": 19,
       "shotCues": [
         0,
-        6,
-        12,
-        18
+        4,
+        8,
+        14
       ],
       "narration": {
         "ja": {
@@ -360,22 +310,17 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 8,
+              "start": 0.45,
+              "end": 10.442,
               "text": "一般相対性理論では、物質やエネルギーと時空の曲率が関係します。"
             },
             {
-              "start": 8,
-              "end": 15,
-              "text": "重力以外の力を受けない物体は、時空の測地線に沿って運動します。"
-            },
-            {
-              "start": 15,
-              "end": 22,
-              "text": "地球が太陽を回る運動も、時空の幾何学によって説明できるのです。"
+              "start": 10.442,
+              "end": 18.5,
+              "text": "自由落下する物体は時空の測地線に沿って運動します。"
             }
           ],
-          "script": "一般相対性理論では、物質やエネルギーと時空の曲率が関係します。重力以外の力を受けない物体は、時空の測地線に沿って運動します。地球が太陽を回る運動も、時空の幾何学によって説明できるのです。"
+          "script": "一般相対性理論では、物質やエネルギーと時空の曲率が関係します。自由落下する物体は時空の測地線に沿って運動します。"
         },
         "en": {
           "src": null,
@@ -383,40 +328,35 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 7.359,
-              "text": "In general relativity, matter and energy are related to spacetime curvature."
+              "start": 0.45,
+              "end": 8.318,
+              "text": "General relativity relates matter and energy to spacetime curvature."
             },
             {
-              "start": 7.359,
-              "end": 11.375,
-              "text": "Objects in free fall follow spacetime geodesics."
+              "start": 8.318,
+              "end": 13.988,
+              "text": "In free fall, objects follow spacetime geodesics."
             },
             {
-              "start": 11.375,
-              "end": 17.566,
-              "text": "Even Earth's orbit around the Sun can be understood through this geometry."
-            },
-            {
-              "start": 17.566,
-              "end": 22,
-              "text": "But the effects of gravity are not limited to matter."
+              "start": 13.988,
+              "end": 18.5,
+              "text": "This is how geometry describes gravity."
             }
           ],
-          "script": "In general relativity, matter and energy are related to spacetime curvature. Objects in free fall follow spacetime geodesics. Even Earth's orbit around the Sun can be understood through this geometry. But the effects of gravity are not limited to matter."
+          "script": "General relativity relates matter and energy to spacetime curvature. In free fall, objects follow spacetime geodesics. This is how geometry describes gravity."
         }
       }
     },
     {
       "id": "06",
-      "startSec": 124,
-      "durationSec": 33,
+      "startSec": 101,
+      "durationSec": 27,
       "shotCues": [
         0,
-        7,
-        14,
-        20,
-        27
+        5,
+        11,
+        15,
+        22
       ],
       "narration": {
         "ja": {
@@ -425,32 +365,27 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 6.545,
-              "text": "光も、曲がった時空の測地線に沿って進みます。"
+              "start": 0.45,
+              "end": 5.902,
+              "text": "光も曲がった時空の測地線に沿います。"
             },
             {
-              "start": 6.545,
-              "end": 15.114,
-              "text": "手前の銀河の重力によって、遠くの銀河が弧や輪に見えることがあります。"
+              "start": 5.902,
+              "end": 12.566,
+              "text": "遠くの銀河の像が弧や輪になる重力レンズ効果。"
             },
             {
-              "start": 15.114,
-              "end": 18.39,
-              "text": "これが重力レンズ効果です。"
+              "start": 12.566,
+              "end": 18.927,
+              "text": "ブラックホールの近くでは光が大きく曲がり、"
             },
             {
-              "start": 18.39,
-              "end": 25.447,
-              "text": "ブラックホールの近くでは、この効果はさらに強くなります。"
-            },
-            {
-              "start": 25.447,
-              "end": 32,
-              "text": "事象の地平面の内側からは、光さえ外へ逃れられません。"
+              "start": 18.927,
+              "end": 26.5,
+              "text": "事象の地平面の内側からは光さえ外へ逃れられません。"
             }
           ],
-          "script": "光も、曲がった時空の測地線に沿って進みます。手前の銀河の重力によって、遠くの銀河が弧や輪に見えることがあります。これが重力レンズ効果です。ブラックホールの近くでは、この効果はさらに強くなります。事象の地平面の内側からは、光さえ外へ逃れられません。"
+          "script": "光も曲がった時空の測地線に沿います。遠くの銀河の像が弧や輪になる重力レンズ効果。ブラックホールの近くでは光が大きく曲がり、事象の地平面の内側からは光さえ外へ逃れられません。"
         },
         "en": {
           "src": null,
@@ -458,49 +393,44 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 6.813,
-              "text": "Light also follows geodesics through curved spacetime."
+              "start": 0.45,
+              "end": 4.229,
+              "text": "Light follows geodesics too."
             },
             {
-              "start": 6.813,
-              "end": 14.885,
-              "text": "A foreground galaxy can distort the image of a distant galaxy into arcs, or"
+              "start": 4.229,
+              "end": 12.328,
+              "text": "A distant galaxy can appear as arcs or a ring: gravitational"
             },
             {
-              "start": 14.885,
-              "end": 16.177,
-              "text": "even a ring."
+              "start": 12.328,
+              "end": 13.677,
+              "text": "lensing."
             },
             {
-              "start": 16.177,
-              "end": 19.406,
-              "text": "This is gravitational lensing."
+              "start": 13.677,
+              "end": 19.616,
+              "text": "Near a black hole, light bends dramatically."
             },
             {
-              "start": 19.406,
-              "end": 24.788,
-              "text": "Near a black hole, the effects can become extreme."
-            },
-            {
-              "start": 24.788,
-              "end": 32,
-              "text": "Inside the event horizon, not even light can escape to the outside."
+              "start": 19.616,
+              "end": 26.5,
+              "text": "Inside the event horizon, even light cannot escape."
             }
           ],
-          "script": "Light also follows geodesics through curved spacetime. A foreground galaxy can distort the image of a distant galaxy into arcs, or even a ring. This is gravitational lensing. Near a black hole, the effects can become extreme. Inside the event horizon, not even light can escape to the outside."
+          "script": "Light follows geodesics too. A distant galaxy can appear as arcs or a ring: gravitational lensing. Near a black hole, light bends dramatically. Inside the event horizon, even light cannot escape."
         }
       }
     },
     {
       "id": "07",
-      "startSec": 157,
-      "durationSec": 24,
+      "startSec": 128,
+      "durationSec": 22,
       "shotCues": [
         0,
-        7,
-        13,
-        19
+        8,
+        12,
+        17
       ],
       "narration": {
         "ja": {
@@ -509,27 +439,27 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 8.207,
-              "text": "アインシュタイン方程式は、時空の曲率と物質やエネルギーの分布を結びつけます。"
+              "start": 0.45,
+              "end": 8.598,
+              "text": "アインシュタイン方程式は時空の曲率と物質やエネルギーの分布を結びつけます"
             },
             {
-              "start": 8.207,
-              "end": 13.897,
-              "text": "その方程式は、時空のゆがみが波として伝わることも予言します。"
+              "start": 8.598,
+              "end": 10.862,
+              "text": "。"
             },
             {
-              "start": 13.897,
-              "end": 16.172,
-              "text": "重力波です。"
+              "start": 10.862,
+              "end": 13.352,
+              "text": "重力波も予言しました。"
             },
             {
-              "start": 16.172,
-              "end": 23,
+              "start": 13.352,
+              "end": 21.5,
               "text": "二千十五年、ブラックホールの合体による重力波が初めて直接検出されました。"
             }
           ],
-          "script": "アインシュタイン方程式は、時空の曲率と物質やエネルギーの分布を結びつけます。その方程式は、時空のゆがみが波として伝わることも予言します。重力波です。二千十五年、ブラックホールの合体による重力波が初めて直接検出されました。"
+          "script": "アインシュタイン方程式は時空の曲率と物質やエネルギーの分布を結びつけます。重力波も予言しました。二千十五年、ブラックホールの合体による重力波が初めて直接検出されました。"
         },
         "en": {
           "src": null,
@@ -537,47 +467,42 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 6.159,
-              "text": "Einstein's field equations connect the curvature of spacetime to the"
+              "start": 0.45,
+              "end": 7.362,
+              "text": "Einstein's field equations connect spacetime curvature with matter"
             },
             {
-              "start": 6.159,
-              "end": 8.738,
-              "text": "distribution of matter and energy."
+              "start": 7.362,
+              "end": 8.514,
+              "text": "and energy."
             },
             {
-              "start": 8.738,
-              "end": 14.124,
-              "text": "They also predict gravitational waves: disturbances that travel through"
+              "start": 8.514,
+              "end": 11.97,
+              "text": "They predict gravitational waves."
             },
             {
-              "start": 14.124,
-              "end": 15.034,
-              "text": "spacetime."
+              "start": 11.97,
+              "end": 18.568,
+              "text": "In twenty fifteen, waves from merging black holes were directly"
             },
             {
-              "start": 15.034,
-              "end": 20.876,
-              "text": "In twenty fifteen, gravitational waves from merging black holes were directly"
-            },
-            {
-              "start": 20.876,
-              "end": 23,
+              "start": 18.568,
+              "end": 21.5,
               "text": "detected for the first time."
             }
           ],
-          "script": "Einstein's field equations connect the curvature of spacetime to the distribution of matter and energy. They also predict gravitational waves: disturbances that travel through spacetime. In twenty fifteen, gravitational waves from merging black holes were directly detected for the first time."
+          "script": "Einstein's field equations connect spacetime curvature with matter and energy. They predict gravitational waves. In twenty fifteen, waves from merging black holes were directly detected for the first time."
         }
       }
     },
     {
       "id": "08",
-      "startSec": 181,
-      "durationSec": 11,
+      "startSec": 150,
+      "durationSec": 10,
       "shotCues": [
         0,
-        5
+        4
       ],
       "narration": {
         "ja": {
@@ -586,13 +511,13 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 4.462,
+              "start": 0.45,
+              "end": 3.931,
               "text": "三角形からブラックホールまで。"
             },
             {
-              "start": 4.462,
-              "end": 10,
+              "start": 3.931,
+              "end": 9.5,
               "text": "幾何学は、宇宙の姿を理解するための言葉なのです。"
             }
           ],
@@ -604,14 +529,14 @@
           "durationSec": null,
           "cues": [
             {
-              "start": 1,
-              "end": 8.714,
-              "text": "From triangles to black holes, geometry gives us a way to understand the"
+              "start": 0.45,
+              "end": 8.048,
+              "text": "From triangles to black holes, geometry gives us a way to understand"
             },
             {
-              "start": 8.714,
-              "end": 10,
-              "text": "universe."
+              "start": 8.048,
+              "end": 9.5,
+              "text": "the universe."
             }
           ],
           "script": "From triangles to black holes, geometry gives us a way to understand the universe."
