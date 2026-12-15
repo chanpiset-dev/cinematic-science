@@ -1,1 +1,21 @@
-import {galaxy,blackHole,glow,dot,line,series,ring,label,L,gold,blue,TAU,ease,mix} from "../js/core/visuals.js";import {massBall,bendingRay,ramp} from "../js/core/story.js";export function lensRoots(beta,thetaE){const d=Math.sqrt(beta*beta+4*thetaE*thetaE);return [(beta+d)/2,(beta-d)/2]}export default function(c,t,d,v,q){const p=q.p;if(q.i===0&&t<1.1){massBall(c,0,0,24);bendingRay(c,1,1);return}if(q.i===0){galaxy(c,-180,-70,100,.2,13);galaxy(c,50,10,135,-.2,21);const rays=[-65,65];for(const y of rays)line(c,[[-205,-70],[50,y],[275,0]],blue,1.8,.85);dot(c,275,0,5,gold);label(c,L(v,"光源","SOURCE"),-180,65,15);label(c,L(v,"レンズ銀河","LENS GALAXY"),50,155,15);return}if(q.i===1){const beta=mix(.85,0,ease(p)),E=100,[a,b]=lensRoots(beta,1);glow(c,0,0,90,"rgba(155,168,221,",.5);dot(c,0,0,18,"#bdab95");if(beta<.035){for(let i=0;i<8;i++)ring(c,0,0,E+i-4,"rgba(137,202,255,"+(.65-i*.065)+")",2);label(c,L(v,"アインシュタインリング","EINSTEIN RING"),0,145,20,gold)}else{for(const [z,sign] of [[a,1],[b,-1]]){const r=Math.abs(z)*E,angle=sign===1?0:Math.PI;for(let i=0;i<5;i++)line(c,series(55,u=>[Math.cos(angle+mix(-.55,.55,u))*(r+i*2),Math.sin(angle+mix(-.55,.55,u))*(r+i*2)]),blue,2,.8-i*.12)}label(c,L(v,"点質量・薄レンズ近似","POINT MASS / THIN LENS"),0,176,16,gold)}return}if(q.i===2){blackHole(c,32+10*ease(p),t);return}blackHole(c,q.i===3?42+12*ease(p):54,t);if(q.i===4){line(c,[[35,-35],[115,-112],[195,-112]],gold,1);label(c,L(v,"シャドウ","SHADOW"),192,-128,15,gold);label(c,L(v,"事象の地平面とは異なる","NOT THE EVENT HORIZON"),0,145,16,blue)}}
+import {galaxy,blackHole,glow,dot,line,series,label,L,gold,blue,mix} from "../js/core/visuals.js";
+import {massBall,bendingRay,ramp} from "../js/core/story.js";
+import {lensRoots,lensImage} from "../js/core/lens.js";export {lensRoots};
+const sourceX=-220,observerX=220,S=56;
+export function rayVertices(beta){return lensRoots(beta).map(theta=>[[sourceX,2*S*beta],[0,S*theta],[observerX,0]])}
+function side(c,v,beta,k,opacity=1){c.save();c.globalAlpha*=opacity;
+ galaxy(c,sourceX,2*S*beta,38,.2,13);massBall(c,0,0,25);dot(c,observerX,0,5,blue);
+ for(const [j,path] of rayVertices(beta).entries()){const progress=Math.min(1,Math.max(0,k-j*.12));if(progress<=0)continue;
+ const [a,b,z]=path;const pts=series(100,u=>{const s=u*progress;return s<.5?[mix(a[0],b[0],s*2),mix(a[1],b[1],s*2)]:[mix(b[0],z[0],2*s-1),mix(b[1],z[1],2*s-1)]});line(c,pts,gold,5,.12);line(c,pts,gold,1.9);const p=pts.at(-1);dot(c,...p,3,"#fff0c7");
+ if(progress>=.999){c.save();c.setLineDash([4,5]);line(c,[z,[sourceX,2*b[1]]],blue,.8,.4);c.restore()}}
+ label(c,L(v,"遠くの銀河","DISTANT GALAXY"),sourceX,-83,13);label(c,L(v,"レンズ天体","LENS"),0,85,13);label(c,L(v,"観測者","OBSERVER"),observerX,30,13);c.restore()}
+function view(c,v,beta,R){glow(c,0,0,R*1.7,"rgba(95,153,211,",.2);lensImage(c,beta,R);galaxy(c,0,0,R*.26,.3,21)}
+export default function(c,t,d,v,q){
+ if(t<2){const k=ramp(t,0,2);c.save();c.globalAlpha*=1-k;massBall(c,0,0,24);bendingRay(c,1,1);c.restore();side(c,v,.55,0,k);return}
+ if(t<8){side(c,v,.55,Math.min(1.12,(t-2)/4.8));return}
+ if(t<11){const k=ramp(t,8,11);c.save();c.translate(-135*k,0);c.scale(1-.48*k,1-.48*k);side(c,v,.55,1.12);c.restore();if(k>.001){c.save();c.translate(156,0);c.scale(k,k);view(c,v,.55,60);c.restore()}if(k>.7)label(c,L(v,"観測される像","OBSERVED IMAGE"),156,105,13);return}
+ if(t<16){const k=ramp(t,11,15),beta=.55*(1-k),zoom=ramp(t,14.7,16);c.save();c.globalAlpha*=1-zoom;c.translate(-135,0);c.scale(.52,.52);side(c,v,beta,1.12);c.restore();c.save();c.translate(156*(1-zoom),0);view(c,v,beta,mix(60,102,zoom));c.restore();if(t>13.3)label(c,L(v,"アインシュタインリング","EINSTEIN RING"),156*(1-zoom),128,15,gold);return}
+ if(t<18.5){const k=ramp(t,16,18.5);c.save();c.globalAlpha*=1-k;view(c,v,0,102+15*k);c.restore();c.save();c.globalAlpha*=k;blackHole(c,28+12*k,t);c.restore();return}
+ blackHole(c,40+14*ramp(t,18.5,24),t);
+ if(t>=24)label(c,L(v,"ブラックホールのシャドウ","BLACK HOLE SHADOW"),0,123,15,gold)
+}

@@ -1,5 +1,5 @@
 {
-  "version": "2.0d-preview",
+  "version": "2.0e-preview",
   "totalDurationSec": 165,
   "captionTiming": "estimated editorial cues, not speech-synchronized",
   "scenes": [
@@ -405,10 +405,12 @@
       "durationSec": 27,
       "shotCues": [
         0,
-        5,
+        2,
+        8,
         11,
-        15,
-        22
+        16,
+        18.5,
+        24
       ],
       "narration": {
         "ja": {
@@ -418,26 +420,41 @@
           "cues": [
             {
               "start": 0.2,
-              "end": 5,
-              "text": "光も、曲がった時空の測地線に沿って進みます。"
+              "end": 3.5,
+              "text": "遠くの銀河から、光が届きます。"
             },
             {
-              "start": 5,
+              "start": 3.5,
+              "end": 8,
+              "text": "途中に質量の大きな天体があると、光の経路が曲がります。"
+            },
+            {
+              "start": 8,
               "end": 11,
-              "text": "遠くの銀河の像が弧や輪になる、重力レンズ効果です。"
+              "text": "観測者には、同じ銀河が複数の像として見えます。"
             },
             {
               "start": 11,
-              "end": 22,
-              "text": "ブラックホールの近くでは光が大きく曲がります。"
+              "end": 16,
+              "text": "3者がほぼ一直線に並ぶと、像は輪に近づきます。"
             },
             {
-              "start": 22,
+              "start": 16,
+              "end": 18.5,
+              "text": "これが重力レンズ効果です。"
+            },
+            {
+              "start": 18.5,
+              "end": 23,
+              "text": "ブラックホールの近くでは、光がさらに大きく曲がります。"
+            },
+            {
+              "start": 23,
               "end": 26.8,
-              "text": "事象の地平面の内側からは、光さえ外へ逃れられません。"
+              "text": "事象の地平面の内側からは、光さえ逃れられません。"
             }
           ],
-          "script": "光も、曲がった時空の測地線に沿って進みます。遠くの銀河の像が弧や輪になる、重力レンズ効果です。ブラックホールの近くでは光が大きく曲がります。事象の地平面の内側からは、光さえ外へ逃れられません。"
+          "script": "遠くの銀河から、光が届きます。途中に質量の大きな天体があると、光の経路が曲がります。観測者には、同じ銀河が複数の像として見えます。三者がほぼ一直線に並ぶと、像は輪に近づきます。これが重力レンズ効果です。ブラックホールの近くでは、光がさらに大きく曲がります。事象の地平面の内側からは、光さえ逃れられません。"
         },
         "en": {
           "src": null,
@@ -446,26 +463,41 @@
           "cues": [
             {
               "start": 0.2,
-              "end": 5,
-              "text": "Light follows null geodesics in curved spacetime."
+              "end": 3.5,
+              "text": "Light travels from a distant galaxy."
             },
             {
-              "start": 5,
+              "start": 3.5,
+              "end": 8,
+              "text": "A massive object along the way bends the light paths."
+            },
+            {
+              "start": 8,
               "end": 11,
-              "text": "Gravitational lensing can turn distant galaxies into arcs or rings."
+              "text": "The observer can see multiple images of the same galaxy."
             },
             {
               "start": 11,
-              "end": 22,
-              "text": "Near a black hole, light bends dramatically."
+              "end": 16,
+              "text": "Near perfect alignment, the images approach a ring."
             },
             {
-              "start": 22,
+              "start": 16,
+              "end": 18.5,
+              "text": "This is gravitational lensing."
+            },
+            {
+              "start": 18.5,
+              "end": 23,
+              "text": "Near a black hole, light bends much more strongly."
+            },
+            {
+              "start": 23,
               "end": 26.8,
               "text": "Inside the event horizon, even light cannot escape."
             }
           ],
-          "script": "Light follows null geodesics in curved spacetime. Gravitational lensing can turn distant galaxies into arcs or rings. Near a black hole, light bends dramatically. Inside the event horizon, even light cannot escape."
+          "script": "Light travels from a distant galaxy. A massive object along the way bends the light paths. The observer can see multiple images of the same galaxy. Near perfect alignment, the images approach a ring. This is gravitational lensing. Near a black hole, light bends much more strongly. Inside the event horizon, even light cannot escape."
         }
       }
     },

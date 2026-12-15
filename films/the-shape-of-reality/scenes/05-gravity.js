@@ -1,5 +1,16 @@
-import {line,dot,label,L,gold,blue,series,TAU,project} from "../js/core/visuals.js";
+import {line,dot,label,L,gold,blue,series,TAU,project,glow} from "../js/core/visuals.js";
 import {ramp,curvedMesh,massBall,bendingRay} from "../js/core/story.js";
-export default function(c,t,d,v,q){if(t<8){curvedMesh(c,{strength:1,angle:.38+.22*ramp(t,0,8),scale:89});const k=ramp(t,3,8);if(k>0)bendingRay(c,1,k,[0,-10],.78);label(c,L(v,"時空の曲率の模式図","CURVATURE · SCHEMATIC"),0,147,14);return}
-if(t<14){c.save();c.translate(-125,0);massBall(c,0,0,23);const a=t*1.1;const pts=series(100,u=>[85*Math.cos(TAU*u),53*Math.sin(TAU*u)]);line(c,pts,blue,1.3);dot(c,85*Math.cos(a),53*Math.sin(a),5,blue);c.restore();c.save();c.translate(126,0);line(c,series(120,u=>project([.65*Math.cos(u*TAU*2),1.5-3*u,.65*Math.sin(u*TAU*2)],.5,.23,5).slice(0,2).map(x=>x*65)),gold,2);line(c,[[0,105],[0,-105]],blue,.8);c.restore();label(c,L(v,"空間の軌道","SPATIAL ORBIT"),-125,137,13);label(c,L(v,"時空の世界線","WORLDLINE"),126,137,13);return}
-massBall(c,0,0,24);bendingRay(c,1,ramp(t,14,18));label(c,L(v,"光の経路も曲がる（模式図）","LIGHT BENDS · SCHEMATIC"),0,147,14)}
+// Shared orbital phase. The second coordinate represents minus ct.
+export function orbitEvent(u){const a=TAU*1.6*u;return [Math.cos(a),1.35-2.7*u,Math.sin(a)]}
+export default function(c,t,d,v,q){
+ if(t<8){curvedMesh(c,{strength:1,angle:.38+.22*ramp(t,0,8),scale:89});const k=ramp(t,3,8);if(k>0)bendingRay(c,1,k,[0,-10],.78);return}
+ if(t<14){const u=Math.min(1,(t-8)/5.7),a=TAU*1.6*u;
+ c.save();c.translate(-135,-8);curvedMesh(c,{strength:1,angle:.5,scale:37,mass:false});massBall(c,0,0,21);
+ const pr=a=>[76*Math.cos(a),42*Math.sin(a)];line(c,series(120,z=>pr(z*TAU)),blue,1.2,.65);
+ line(c,series(100,z=>pr(a-.8*(1-z))),blue,3,.8);const p=pr(a);glow(c,...p,12,"rgba(120,197,246,",.65);dot(c,...p,5,blue);c.restore();
+ c.save();c.translate(135,-8);const pp=z=>project(orbitEvent(z),.25,.18,5).slice(0,2).map((x,i)=>x*(i===0?61:75));
+ line(c,[[0,117],[0,-119]],blue,.9);line(c,[[-4,-111],[0,-119],[4,-111]],blue,1.1);label(c,"ct",12,-124,14,blue);
+ const pts=series(160,z=>pp(z*u));line(c,pts,gold,5,.12);line(c,pts,gold,2.3);const end=pts.at(-1);glow(c,...end,13,"rgba(255,205,125,",.65);dot(c,...end,4.5,"#fff0c7");
+ for(let k=1;k<=5;k++){const s=k/6;if(s<u){const p=pp(s);dot(c,...p,2.2,gold)}}c.restore();
+ label(c,L(v,"空間の軌道","SPATIAL ORBIT"),-135,124,14);label(c,L(v,"時空の世界線","WORLDLINE"),135,124,14);return}
+ massBall(c,0,0,24);bendingRay(c,1,ramp(t,14,18));}

@@ -1,2 +1,4 @@
 # THE SHAPE OF REALITY / 現実のかたち
 Phase 2.3D visual preview. 165 seconds / nine chapters. Japanese default, English toggle. Original piano/string synthesis, provisional captions, no narration. Progressive triangle, light cone from wavefronts, software 3D projected and depth-sorted schematic mesh, paired Einstein-equation illustration, no interferometer or repeated equation. Existing Schwarzschild ray-traced thin-disk image retained. Graphic transitions are editorial, not physical equivalences. KaTeX/MathML. Static HTTP. No production deployment.
+
+Phase 2.3E: synced orbit and growing worldline; light paths to observer and extended-source lens mapping; delayed black-hole reveal; unified palette and removed repeated overlay notices. All visuals are computer-generated educational illustrations, not observed data. Black hole is a numerical nonrotating thin-disk model, not a measurement. No speech recordings.
