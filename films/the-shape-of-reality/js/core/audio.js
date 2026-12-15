@@ -12,7 +12,7 @@ export class AudioEngine{
  ramp(param,value,seconds){if(!this.ctx)return;const now=this.ctx.currentTime;if(param.cancelAndHoldAtTime)param.cancelAndHoldAtTime(now);else{const v=param.value;param.cancelScheduledValues(now);param.setValueAtTime(v,now)}param.linearRampToValueAtTime(value,now+seconds)}
  setVolumes(music,voice){this.musicVolume=Math.max(0,Math.min(1,Number(music)));this.voiceVolume=Math.max(0,Math.min(1,Number(voice)));if(this.ctx){this.ramp(this.musicGain.gain,this.music?this.musicVolume:0,.05);this.ramp(this.voiceGain.gain,this.voiceVolume,.05)}}
  duck(active){const target=active?DUCK.level:1;if(target===this.duckTarget||!this.ctx)return;this.duckTarget=target;this.ramp(this.duckGain.gain,target,active?DUCK.attack:DUCK.release)}
- stopVoice(){this.token++;this.abort?.abort();this.abort=null;this.pending=null;this.activeKey="";this.failedKey="";if(this.current){try{this.current.node.stop()}catch{}this.current.node.disconnect();this.current=null}this.duck(false)}
+ stopVoice(){this.token++;this.abort?.abort();this.abort=null;this.pending=null;this.activeKey="";this.failedKey="";if(this.current){const item=this.current;this.current=null;item.node.onended=null;try{item.node.stop()}catch{}item.node.disconnect()}this.duck(false)}
  stopScore(){for(const n of this.nodes){try{n.stop()}catch{}}this.nodes.clear();this.lastBeat=-1}
  stop(){this.stopVoice();this.stopScore()}
  setVoice(v){this.voice=!!v;if(!this.voice)this.stopVoice()}
