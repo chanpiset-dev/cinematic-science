@@ -36,8 +36,8 @@ Use Japanese standard terms and natural speech; subtitles follow approved spoken
 
 ## Review of draft
 - Scene 00–02: motivation and examples correct under stated assumptions; spherical triangle uses north pole and two equator points separated by 90° longitude. Distinguish lines on plane and geodesics in other geometries. Hyperbolic triangle uses geodesics. Avoid claiming curved space needs a higher-dimensional container.
-- Scene 03: cylinder is locally isometric to plane, globally different topology; narration about distances is local/sheet distances before identification. In shot show patch away from seam, explanatory caption 「局所的な距離は変わらない」 / “local distances are unchanged”. Geodesics not globally minimal. Distinguish spatial metric and Lorentzian metric in following scene.
-- Scene 04: light cone boundary not all causal future; interior is accessible to sublight signals, cone surface to light. Label future/past. No claim that spacetime is a four-dimensional Euclidean space.
+- Scene 03: cylinder is locally isometric to plane, globally different topology; narration explicitly says local distances; no global isometry claim. In shot show patch away from seam, explanatory caption 「局所的な距離は変わらない」 / “local distances are unchanged”. Geodesics not globally minimal. Distinguish spatial metric and Lorentzian metric in following scene.
+- Scene 04: light cone marks causal boundary, not the entire causal future; interior is accessible to sublight signals, cone surface to light. Label future/past. No claim that spacetime is a four-dimensional Euclidean space.
 - Scene 05: free fall test bodies and vacuum curvature nuance. Use spatial orbit as projection, not motion down a physical slope.
 - Scene 06: lens alignment and event horizon descriptions are conditional/causal. Do not conflate ring, shadow, horizon or accretion disk. No strong-field computation implied.
 - Scene 07: equation shown with Λ; wave visualization uses transverse test particle motion, relative displacement, exaggerated scale; 2015 detection vs 2016 announcement.

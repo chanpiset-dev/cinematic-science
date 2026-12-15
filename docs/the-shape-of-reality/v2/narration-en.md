@@ -16,11 +16,11 @@ On a sphere, the equator and two meridians can form a triangle with three right 
 
 ## 03 — The Geometry Within (0:59–1:19, 20s)
 
-Curvature can be measured from within a surface. Roll a flat sheet into a cylinder, and its intrinsic distances remain unchanged. A metric defines lengths; geodesics generalize straight lines. Together they help us describe the geometry of space.
+Curvature can be measured from within a surface. Roll a flat sheet into a cylinder, and its local intrinsic distances remain unchanged. A metric defines lengths; geodesics generalize straight lines. Together they help us describe the geometry of space.
 
 ## 04 — Space Meets Time (1:19–1:41, 22s)
 
-Special relativity combines space and time into spacetime. A moving object traces a worldline. The light cone marks the boundary of what light can reach. So far, spacetime is flat. What changes when gravity enters the picture?
+Special relativity combines space and time into spacetime. A moving object traces a worldline. The light cone marks the boundary of causal influence. So far, spacetime is flat. What changes when gravity enters the picture?
 
 ## 05 — How Geometry Becomes Gravity (1:41–2:04, 23s)
 

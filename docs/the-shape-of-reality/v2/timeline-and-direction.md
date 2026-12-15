@@ -7,8 +7,8 @@ Version 1.0: 288 s. Version 2.0 nominal cut: 192 s (288/192 = 1.5). Timecodes ar
 | 00 | 現実のかたち / The Shape of Reality | 0:00 | 0:16 | 16 | 53 / 9.5 | 27 / 10.8 |
 | 01 | 平らな空間 / The Euclidean World | 0:16 | 0:34 | 18 | 64 / 11.4 | 31 / 12.4 |
 | 02 | 非ユークリッド幾何学 / Beyond Straight Lines | 0:34 | 0:59 | 25 | 90 / 16.1 | 44 / 17.6 |
-| 03 | 空間の曲率 / The Geometry Within | 0:59 | 1:19 | 20 | 85 / 15.2 | 38 / 15.2 |
-| 04 | 空間と時間から時空へ / Space Meets Time | 1:19 | 1:41 | 22 | 90 / 16.1 | 37 / 14.8 |
+| 03 | 空間の曲率 / The Geometry Within | 0:59 | 1:19 | 20 | 90 / 16.1 | 39 / 15.6 |
+| 04 | 空間と時間から時空へ / Space Meets Time | 1:19 | 1:41 | 22 | 94 / 16.8 | 35 / 14 |
 | 05 | 重力と時空の幾何学 / How Geometry Becomes Gravity | 1:41 | 2:04 | 23 | 93 / 16.6 | 40 / 16 |
 | 06 | 時空のゆがみ / The Bend of Spacetime | 2:04 | 2:37 | 33 | 123 / 22 | 49 / 19.6 |
 | 07 | アインシュタイン方程式 / The Equation of Reality | 2:37 | 3:01 | 24 | 110 / 19.6 | 41 / 16.4 |
