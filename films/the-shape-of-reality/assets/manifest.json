@@ -1,13 +1,17 @@
 {
-  "version": "2.4b-preview",
+  "version": "2.5b-narration-review",
   "narration": {
-    "model": "speech/elevenlabs-v4",
-    "voice": "Jarnathan",
-    "status": "not generated; rights and eligibility not established",
-    "estimatedCredits": null,
-    "consumedCredits": 0
+    "model": "hexgrad/Kokoro-82M",
+    "voices": {
+      "en": "bm_george",
+      "ja": "jf_alpha"
+    },
+    "status": "18 existing Kokoro narration tracks; timing and loudness adjusted",
+    "consumedCredits": 0,
+    "license": "Apache-2.0 model; verify voice/output rights before public release",
+    "reviewManifest": "assets/narration/review-manifest.json"
   },
-  "captionTiming": "Edited chapter 7/8; provisional until licensed narration recorded",
+  "captionTiming": "Measured Kokoro cue boundaries; final audiovisual review pending",
   "music": "Original harmonic sample-style piano and bowed-string synthesis; no external recording",
   "visuals": "Original Canvas2D; 480x280 numerical Schwarzschild disk, harmonized palette, artistic emissivity. Curvature surfaces and paths simplified.",
   "math": "KaTeX 0.16.22 CDN pinned by SRI, native MathML fallback",

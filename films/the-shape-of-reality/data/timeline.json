@@ -1,7 +1,7 @@
 {
-  "version": "2.4b-preview",
+  "version": "2.5b-narration-review",
   "totalDurationSec": 165,
-  "captionTiming": "estimated editorial cues, not speech-synchronized",
+  "captionTiming": "Cue boundaries from verified Kokoro waveform ranges, four flagged tracks rescheduled; subjective audiovisual review pending",
   "scenes": [
     {
       "id": "00",
@@ -14,40 +14,42 @@
       ],
       "narration": {
         "ja": {
-          "src": null,
+          "src": "assets/narration/ja/00.wav",
           "captions": "assets/captions/ja/00.vtt",
-          "durationSec": null,
+          "durationSec": 12,
           "cues": [
             {
               "start": 0.6,
-              "end": 6,
+              "end": 4.655,
               "text": "宇宙の空間と時間は、どんな性質を持つのでしょうか。"
             },
             {
-              "start": 7,
-              "end": 11.5,
+              "start": 7.0,
+              "end": 9.578083,
               "text": "まず、幾何学から考えてみましょう。"
             }
           ],
-          "script": "宇宙の空間と時間は、どんな性質を持つのでしょうか。まず、幾何学から考えてみましょう。"
+          "script": "宇宙の空間と時間は、どんな性質を持つのでしょうか。まず、幾何学から考えてみましょう。",
+          "offsetSec": 0
         },
         "en": {
-          "src": null,
+          "src": "assets/narration/en/00.wav",
           "captions": "assets/captions/en/00.vtt",
-          "durationSec": null,
+          "durationSec": 12,
           "cues": [
             {
               "start": 0.6,
-              "end": 6,
+              "end": 3.547708,
               "text": "What is the geometry of the universe?"
             },
             {
-              "start": 7,
-              "end": 11.5,
+              "start": 7.0,
+              "end": 9.564292,
               "text": "Let us begin with geometry."
             }
           ],
-          "script": "What is the geometry of the universe? Let us begin with geometry."
+          "script": "What is the geometry of the universe? Let us begin with geometry.",
+          "offsetSec": 0
         }
       }
     },
@@ -63,60 +65,62 @@
       ],
       "narration": {
         "ja": {
-          "src": null,
+          "src": "assets/narration/ja/01.wav",
           "captions": "assets/captions/ja/01.vtt",
-          "durationSec": null,
+          "durationSec": 14,
           "cues": [
             {
               "start": 0.3,
-              "end": 5,
+              "end": 4.095333,
               "text": "3つの点を直線で結ぶと、三角形になります。"
             },
             {
               "start": 5.2,
-              "end": 8,
+              "end": 8.336292,
               "text": "平面では、内角の和は180°です。"
             },
             {
-              "start": 8,
-              "end": 11,
+              "start": 8.436292,
+              "end": 11.147375,
               "text": "平面の平行線は交わりません。"
             },
             {
-              "start": 11,
-              "end": 13.7,
+              "start": 11.247375,
+              "end": 12.832458,
               "text": "では、球面では？"
             }
           ],
-          "script": "三つの点を直線で結ぶと、三角形になります。平面では、内角の和は百八十度です。平面の平行線は交わりません。では、球面では？"
+          "script": "三つの点を直線で結ぶと、三角形になります。平面では、内角の和は百八十度です。平面の平行線は交わりません。では、球面では？",
+          "offsetSec": 0
         },
         "en": {
-          "src": null,
+          "src": "assets/narration/en/01.wav",
           "captions": "assets/captions/en/01.vtt",
-          "durationSec": null,
+          "durationSec": 14,
           "cues": [
             {
               "start": 0.3,
-              "end": 5,
+              "end": 2.956833,
               "text": "Join three points to form a triangle."
             },
             {
-              "start": 5.2,
-              "end": 8,
+              "start": 4.767917,
+              "end": 8.331917,
               "text": "On a plane, the angles sum to 180 degrees."
             },
             {
-              "start": 8,
-              "end": 11,
+              "start": 8.431917,
+              "end": 11.112625,
               "text": "Parallel lines on a plane never meet."
             },
             {
-              "start": 11,
-              "end": 13.7,
+              "start": 11.212625,
+              "end": 12.722708,
               "text": "What about on a sphere?"
             }
           ],
-          "script": "Join three points to form a triangle. On a plane, the angles sum to 180 degrees. Parallel lines on a plane never meet. What about on a sphere?"
+          "script": "Join three points to form a triangle. On a plane, the angles sum to 180 degrees. Parallel lines on a plane never meet. What about on a sphere?",
+          "offsetSec": 0
         }
       }
     },
@@ -133,60 +137,62 @@
       ],
       "narration": {
         "ja": {
-          "src": null,
+          "src": "assets/narration/ja/02.wav",
           "captions": "assets/captions/ja/02.vtt",
-          "durationSec": null,
+          "durationSec": 21,
           "cues": [
             {
               "start": 0.4,
-              "end": 5,
+              "end": 4.224708,
               "text": "球面上で、赤道と2本の経線を辺にします。"
             },
             {
-              "start": 5,
-              "end": 9,
+              "start": 5.0,
+              "end": 8.684875,
               "text": "この三角形の内角の和は270°です。"
             },
             {
-              "start": 9,
-              "end": 16.9,
+              "start": 9.0,
+              "end": 14.070125,
               "text": "双曲幾何学では、内角の和は180°より小さくなります。"
             },
             {
-              "start": 17,
-              "end": 20.7,
+              "start": 17.0,
+              "end": 20.441375,
               "text": "内角の和は空間の曲率と関係します。"
             }
           ],
-          "script": "球面上で、赤道と二本の経線を辺にします。この三角形の内角の和は二百七十度です。双曲幾何学では、内角の和は百八十度より小さくなります。内角の和は空間の曲率と関係します。"
+          "script": "球面上で、赤道と二本の経線を辺にします。この三角形の内角の和は二百七十度です。双曲幾何学では、内角の和は百八十度より小さくなります。内角の和は空間の曲率と関係します。",
+          "offsetSec": 0
         },
         "en": {
-          "src": null,
+          "src": "assets/narration/en/02.wav",
           "captions": "assets/captions/en/02.vtt",
-          "durationSec": null,
+          "durationSec": 21,
           "cues": [
             {
               "start": 0.4,
-              "end": 5,
+              "end": 4.110583,
               "text": "On a sphere, use the equator and two meridians."
             },
             {
-              "start": 5,
-              "end": 9,
+              "start": 5.0,
+              "end": 9.413,
               "text": "This triangle has a total of 270 degrees."
             },
             {
-              "start": 9,
-              "end": 16.9,
+              "start": 9.513,
+              "end": 15.487833,
               "text": "In hyperbolic geometry, the angle sum is less than 180 degrees."
             },
             {
-              "start": 17,
-              "end": 20.7,
+              "start": 17.0,
+              "end": 19.893583,
               "text": "The angle sum reflects curvature."
             }
           ],
-          "script": "On a sphere, use the equator and two meridians. This triangle has a total of 270 degrees. In hyperbolic geometry, the angle sum is less than 180 degrees. The angle sum reflects curvature."
+          "script": "On a sphere, use the equator and two meridians. This triangle has a total of 270 degrees. In hyperbolic geometry, the angle sum is less than 180 degrees. The angle sum reflects curvature.",
+          "offsetSec": 0
         }
       }
     },
@@ -202,70 +208,72 @@
       ],
       "narration": {
         "ja": {
-          "src": null,
+          "src": "assets/narration/ja/03.wav",
           "captions": "assets/captions/ja/03.vtt",
-          "durationSec": null,
+          "durationSec": 17,
           "cues": [
             {
               "start": 0.4,
-              "end": 3.6,
+              "end": 2.766542,
               "text": "平面を円筒状に丸めます。"
             },
             {
               "start": 3.6,
-              "end": 7,
+              "end": 7.624083,
               "text": "局所的な距離は変わらず、内在的曲率は0です。"
             },
             {
-              "start": 7,
-              "end": 10,
+              "start": 7.724083,
+              "end": 10.351167,
               "text": "計量は空間の距離を定めます。"
             },
             {
-              "start": 10,
-              "end": 13,
+              "start": 10.451167,
+              "end": 13.16525,
               "text": "測地線は直線を一般化します。"
             },
             {
-              "start": 13,
-              "end": 16.7,
+              "start": 13.26525,
+              "end": 15.777,
               "text": "次は、光と時間を考えましょう。"
             }
           ],
-          "script": "平面を円筒状に丸めます。局所的な距離は変わらず、内在的曲率はゼロです。計量は空間の距離を定めます。測地線は直線を一般化します。次は、光と時間を考えましょう。"
+          "script": "平面を円筒状に丸めます。局所的な距離は変わらず、内在的曲率はゼロです。計量は空間の距離を定めます。測地線は直線を一般化します。次は、光と時間を考えましょう。",
+          "offsetSec": 0
         },
         "en": {
-          "src": null,
+          "src": "assets/narration/en/03.wav",
           "captions": "assets/captions/en/03.vtt",
-          "durationSec": null,
+          "durationSec": 17,
           "cues": [
             {
               "start": 0.4,
-              "end": 3.6,
+              "end": 2.574875,
               "text": "Roll a plane into a cylinder."
             },
             {
-              "start": 3.6,
-              "end": 7,
+              "start": 3.192458,
+              "end": 7.307375,
               "text": "Local distances are preserved; intrinsic curvature is zero."
             },
             {
-              "start": 7,
-              "end": 10,
+              "start": 7.407375,
+              "end": 10.0275,
               "text": "A metric defines spatial distances."
             },
             {
-              "start": 10,
-              "end": 13,
+              "start": 10.1275,
+              "end": 12.715542,
               "text": "Geodesics generalize straight lines."
             },
             {
-              "start": 13,
-              "end": 16.7,
+              "start": 13.0,
+              "end": 15.087458,
               "text": "Now consider light and time."
             }
           ],
-          "script": "Roll a plane into a cylinder. Local distances are preserved; intrinsic curvature is zero. A metric defines spatial distances. Geodesics generalize straight lines. Now consider light and time."
+          "script": "Roll a plane into a cylinder. Local distances are preserved; intrinsic curvature is zero. A metric defines spatial distances. Geodesics generalize straight lines. Now consider light and time.",
+          "offsetSec": 0
         }
       }
     },
@@ -283,90 +291,92 @@
       ],
       "narration": {
         "ja": {
-          "src": null,
+          "src": "assets/narration/ja/04.wav",
           "captions": "assets/captions/ja/04.vtt",
-          "durationSec": null,
+          "durationSec": 24,
           "cues": [
             {
               "start": 0.2,
-              "end": 5,
+              "end": 3.062208,
               "text": "平坦な時空で、光を一点から放ちます。"
             },
             {
-              "start": 5,
-              "end": 11,
+              "start": 5.0,
+              "end": 8.445333,
               "text": "空間を2次元で描き、波面を時間軸に重ねます。"
             },
             {
-              "start": 11,
-              "end": 14,
+              "start": 11.0,
+              "end": 12.573875,
               "text": "これが光円錐です。"
             },
             {
-              "start": 14,
-              "end": 16.5,
+              "start": 13.029083,
+              "end": 16.454667,
               "text": "放たれた光は未来の円錐の表面を進みます。"
             },
             {
-              "start": 16.5,
-              "end": 18,
+              "start": 16.554667,
+              "end": 18.627792,
               "text": "物体の世界線は内側です。"
             },
             {
-              "start": 18,
-              "end": 21,
+              "start": 18.727792,
+              "end": 21.87075,
               "text": "外側には、この点から影響が届きません。"
             },
             {
-              "start": 21,
-              "end": 23.8,
+              "start": 21.97075,
+              "end": 23.753792,
               "text": "では、重力がある場合は？"
             }
           ],
-          "script": "平坦な時空で、光を一点から放ちます。空間を二次元で描き、波面を時間軸に重ねます。これが光円錐です。放たれた光は未来の円錐の表面を進みます。物体の世界線は内側です。外側には、この点から影響が届きません。では、重力がある場合は？"
+          "script": "平坦な時空で、光を一点から放ちます。空間を二次元で描き、波面を時間軸に重ねます。これが光円錐です。放たれた光は未来の円錐の表面を進みます。物体の世界線は内側です。外側には、この点から影響が届きません。では、重力がある場合は？",
+          "offsetSec": 0
         },
         "en": {
-          "src": null,
+          "src": "assets/narration/en/04.wav",
           "captions": "assets/captions/en/04.vtt",
-          "durationSec": null,
+          "durationSec": 24,
           "cues": [
             {
               "start": 0.2,
-              "end": 5,
+              "end": 3.376625,
               "text": "Imagine a flash of light in flat spacetime."
             },
             {
-              "start": 5,
-              "end": 11,
+              "start": 5.0,
+              "end": 8.947083,
               "text": "In two spatial dimensions, stack wavefronts along time."
             },
             {
-              "start": 11,
-              "end": 14,
+              "start": 11.0,
+              "end": 12.612542,
               "text": "This is a light cone."
             },
             {
-              "start": 14,
-              "end": 16.5,
+              "start": 13.260417,
+              "end": 16.226458,
               "text": "The flash follows the future cone's surface."
             },
             {
-              "start": 16.5,
-              "end": 18,
+              "start": 16.326458,
+              "end": 18.440792,
               "text": "Matter moves inside it."
             },
             {
-              "start": 18,
-              "end": 21,
+              "start": 18.540792,
+              "end": 21.639458,
               "text": "No signal from this event reaches outside."
             },
             {
-              "start": 21,
-              "end": 23.8,
+              "start": 21.739458,
+              "end": 23.760875,
               "text": "What changes with gravity?"
             }
           ],
-          "script": "Imagine a flash of light in flat spacetime. In two spatial dimensions, stack wavefronts along time. This is a light cone. The flash follows the future cone's surface. Matter moves inside it. No signal from this event reaches outside. What changes with gravity?"
+          "script": "Imagine a flash of light in flat spacetime. In two spatial dimensions, stack wavefronts along time. This is a light cone. The flash follows the future cone's surface. Matter moves inside it. No signal from this event reaches outside. What changes with gravity?",
+          "offsetSec": 0
         }
       }
     },
@@ -382,60 +392,62 @@
       ],
       "narration": {
         "ja": {
-          "src": null,
+          "src": "assets/narration/ja/05.wav",
           "captions": "assets/captions/ja/05.vtt",
-          "durationSec": null,
+          "durationSec": 19,
           "cues": [
             {
               "start": 0.3,
-              "end": 8,
+              "end": 6.200208,
               "text": "一般相対性理論では、物質やエネルギーと時空の曲率が関係します。"
             },
             {
-              "start": 8,
-              "end": 11,
+              "start": 8.0,
+              "end": 11.315333,
               "text": "同じ物体の軌道を、時間とともに描きます。"
             },
             {
-              "start": 11,
-              "end": 14,
+              "start": 11.415333,
+              "end": 13.400292,
               "text": "この軌跡が世界線です。"
             },
             {
-              "start": 14,
-              "end": 18.8,
+              "start": 14.0,
+              "end": 18.158042,
               "text": "自由落下や光の運動は、時空の幾何学に従います。"
             }
           ],
-          "script": "一般相対性理論では、物質やエネルギーと時空の曲率が関係します。同じ物体の軌道を、時間とともに描きます。この軌跡が世界線です。自由落下や光の運動は、時空の幾何学に従います。"
+          "script": "一般相対性理論では、物質やエネルギーと時空の曲率が関係します。同じ物体の軌道を、時間とともに描きます。この軌跡が世界線です。自由落下や光の運動は、時空の幾何学に従います。",
+          "offsetSec": 0
         },
         "en": {
-          "src": null,
+          "src": "assets/narration/en/05.wav",
           "captions": "assets/captions/en/05.vtt",
-          "durationSec": null,
+          "durationSec": 19,
           "cues": [
             {
               "start": 0.3,
-              "end": 8,
+              "end": 5.703833,
               "text": "General relativity relates matter and energy to spacetime curvature."
             },
             {
-              "start": 8,
-              "end": 11,
+              "start": 8.0,
+              "end": 10.437833,
               "text": "Track the same orbit through time."
             },
             {
-              "start": 11,
-              "end": 14,
+              "start": 11.0,
+              "end": 13.234708,
               "text": "This path is its worldline."
             },
             {
-              "start": 14,
-              "end": 18.8,
+              "start": 14.0,
+              "end": 17.863875,
               "text": "Free fall and light follow spacetime geometry."
             }
           ],
-          "script": "General relativity relates matter and energy to spacetime curvature. Track the same orbit through time. This path is its worldline. Free fall and light follow spacetime geometry."
+          "script": "General relativity relates matter and energy to spacetime curvature. Track the same orbit through time. This path is its worldline. Free fall and light follow spacetime geometry.",
+          "offsetSec": 0
         }
       }
     },
@@ -455,90 +467,92 @@
       ],
       "narration": {
         "ja": {
-          "src": null,
+          "src": "assets/narration/ja/06.wav",
           "captions": "assets/captions/ja/06.vtt",
-          "durationSec": null,
+          "durationSec": 27,
           "cues": [
             {
               "start": 0.2,
-              "end": 3.5,
+              "end": 2.74125,
               "text": "遠くの銀河から光が届きます。"
             },
             {
               "start": 3.5,
-              "end": 8,
+              "end": 6.7235,
               "text": "途中の天体の重力で、光が曲がります。"
             },
             {
-              "start": 8,
-              "end": 11,
+              "start": 8.0,
+              "end": 10.767042,
               "text": "同じ銀河が複数の像に見えます。"
             },
             {
-              "start": 11,
-              "end": 17.5,
+              "start": 11.0,
+              "end": 16.358,
               "text": "銀河・レンズ天体・観測者が一直線に。対称なレンズなら輪になります。"
             },
             {
-              "start": 17.5,
-              "end": 21,
+              "start": 17.488542,
+              "end": 20.497875,
               "text": "さらに強い重力場、ブラックホールへ。"
             },
             {
-              "start": 21,
-              "end": 24.2,
+              "start": 20.597875,
+              "end": 24.286792,
               "text": "事象の地平面の内側から光は逃げられません。"
             },
             {
-              "start": 24.2,
-              "end": 26.8,
+              "start": 24.386792,
+              "end": 26.92,
               "text": "シャドウは地平面とは異なります。"
             }
           ],
-          "script": "遠くの銀河から光が届きます。途中の天体の重力で、光が曲がります。同じ銀河が複数の像に見えます。銀河・レンズ天体・観測者が一直線に。対称なレンズなら輪になります。さらに強い重力場、ブラックホールへ。事象の地平面の内側から光は逃げられません。シャドウは地平面とは異なります。"
+          "script": "遠くの銀河から光が届きます。途中の天体の重力で、光が曲がります。同じ銀河が複数の像に見えます。銀河・レンズ天体・観測者が一直線に。対称なレンズなら輪になります。さらに強い重力場、ブラックホールへ。事象の地平面の内側から光は逃げられません。シャドウは地平面とは異なります。",
+          "offsetSec": 0
         },
         "en": {
-          "src": null,
+          "src": "assets/narration/en/06.wav",
           "captions": "assets/captions/en/06.vtt",
-          "durationSec": null,
+          "durationSec": 27,
           "cues": [
             {
               "start": 0.2,
-              "end": 3.5,
+              "end": 2.89525,
               "text": "Light travels from a distant galaxy."
             },
             {
               "start": 3.5,
-              "end": 8,
+              "end": 6.097333,
               "text": "A foreground mass bends its light."
             },
             {
-              "start": 8,
-              "end": 11,
+              "start": 8.0,
+              "end": 11.387375,
               "text": "One galaxy appears as multiple images."
             },
             {
-              "start": 11,
-              "end": 17.5,
+              "start": 11.487375,
+              "end": 16.282208,
               "text": "With a symmetric lens and exact alignment, an Einstein ring appears."
             },
             {
               "start": 17.5,
-              "end": 21,
+              "end": 20.220042,
               "text": "Now a stronger field: a black hole."
             },
             {
-              "start": 21,
-              "end": 24.2,
+              "start": 20.503333,
+              "end": 24.131667,
               "text": "Light cannot escape from inside the event horizon."
             },
             {
-              "start": 24.2,
-              "end": 26.8,
+              "start": 24.231667,
+              "end": 26.92,
               "text": "The shadow differs from the horizon."
             }
           ],
-          "script": "Light travels from a distant galaxy. A foreground mass bends its light. One galaxy appears as multiple images. With a symmetric lens and exact alignment, an Einstein ring appears. Now a stronger field: a black hole. Light cannot escape from inside the event horizon. The shadow differs from the horizon."
+          "script": "Light travels from a distant galaxy. A foreground mass bends its light. One galaxy appears as multiple images. With a symmetric lens and exact alignment, an Einstein ring appears. Now a stronger field: a black hole. Light cannot escape from inside the event horizon. The shadow differs from the horizon.",
+          "offsetSec": 0
         }
       }
     },
@@ -556,60 +570,62 @@
       ],
       "narration": {
         "ja": {
-          "src": null,
+          "src": "assets/narration/ja/07.wav",
           "captions": "assets/captions/ja/07.vtt",
-          "durationSec": null,
+          "durationSec": 22,
           "cues": [
             {
-              "start": 2,
-              "end": 8,
+              "start": 2.0,
+              "end": 6.783083,
               "text": "物質・エネルギーと時空の曲率を結ぶ、アインシュタイン方程式。"
             },
             {
-              "start": 8,
-              "end": 12,
+              "start": 8.0,
+              "end": 11.313458,
               "text": "自由落下する物体は測地線を進みます。"
             },
             {
-              "start": 12,
-              "end": 19,
+              "start": 12.0,
+              "end": 15.313958,
               "text": "ブラックホールの合体で、重力波が生じます。"
             },
             {
-              "start": 19,
-              "end": 21.8,
+              "start": 18.405833,
+              "end": 21.92,
               "text": "2015年、初めて直接検出されました。"
             }
           ],
-          "script": "物質・エネルギーと時空の曲率を結ぶ、アインシュタイン方程式。自由落下する物体は測地線を進みます。ブラックホールの合体で、重力波が生じます。二千十五年、初めて直接検出されました。"
+          "script": "物質・エネルギーと時空の曲率を結ぶ、アインシュタイン方程式。自由落下する物体は測地線を進みます。ブラックホールの合体で、重力波が生じます。二千十五年、初めて直接検出されました。",
+          "offsetSec": 0
         },
         "en": {
-          "src": null,
+          "src": "assets/narration/en/07.wav",
           "captions": "assets/captions/en/07.vtt",
-          "durationSec": null,
+          "durationSec": 22,
           "cues": [
             {
-              "start": 2,
-              "end": 8,
+              "start": 2.0,
+              "end": 7.409417,
               "text": "Einstein's field equations link matter and energy to spacetime curvature."
             },
             {
-              "start": 8,
-              "end": 12,
+              "start": 8.0,
+              "end": 11.274167,
               "text": "Freely falling bodies follow geodesics."
             },
             {
-              "start": 12,
-              "end": 19,
+              "start": 12.0,
+              "end": 15.951417,
               "text": "Merging black holes generate gravitational waves."
             },
             {
-              "start": 19,
-              "end": 21.8,
+              "start": 18.34475,
+              "end": 21.92,
               "text": "First directly detected in 2015."
             }
           ],
-          "script": "Einstein's field equations link matter and energy to spacetime curvature. Freely falling bodies follow geodesics. Merging black holes generate gravitational waves. First directly detected in 2015."
+          "script": "Einstein's field equations link matter and energy to spacetime curvature. Freely falling bodies follow geodesics. Merging black holes generate gravitational waves. First directly detected in 2015.",
+          "offsetSec": 0
         }
       }
     },
@@ -624,30 +640,32 @@
       ],
       "narration": {
         "ja": {
-          "src": null,
+          "src": "assets/narration/ja/08.wav",
           "captions": "assets/captions/ja/08.vtt",
-          "durationSec": null,
+          "durationSec": 9,
           "cues": [
             {
-              "start": 2,
-              "end": 6.4,
+              "start": 2.0,
+              "end": 5.578375,
               "text": "幾何学は、宇宙の姿を理解するための言葉です。"
             }
           ],
-          "script": "幾何学は、宇宙の姿を理解するための言葉です。"
+          "script": "幾何学は、宇宙の姿を理解するための言葉です。",
+          "offsetSec": 0
         },
         "en": {
-          "src": null,
+          "src": "assets/narration/en/08.wav",
           "captions": "assets/captions/en/08.vtt",
-          "durationSec": null,
+          "durationSec": 9,
           "cues": [
             {
-              "start": 2,
-              "end": 6.4,
+              "start": 2.0,
+              "end": 5.679333,
               "text": "Geometry helps us understand the universe."
             }
           ],
-          "script": "Geometry helps us understand the universe."
+          "script": "Geometry helps us understand the universe.",
+          "offsetSec": 0
         }
       }
     }

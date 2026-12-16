@@ -13,8 +13,8 @@
   "voice": "Narration",
   "fullscreen": "Fullscreen",
   "progress": "Timeline",
-  "preview": "VISUAL PREVIEW • NARRATION PENDING",
-  "missing": "Bilingual captions use provisional timing. Narration is not recorded.",
+  "preview": "NARRATED PREVIEW • JP / EN",
+  "missing": "Narration recorded. Review audio, captions and score.",
   "audioError": "Audio failed. Retry or turn VO off and resume.",
   "loading": "Loading",
   "scene": [

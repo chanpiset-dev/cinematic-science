@@ -1,0 +1,925 @@
+{
+  "source_commit": "b6e6ea23caa5c971a68753abf8e1876ccb593ae7",
+  "source_timeline_blob": "ee2b5e058131cd1e49a9ff00a9434ca90a816ace",
+  "model": "hexgrad/Kokoro-82M",
+  "voices": {
+    "en": "bm_george",
+    "ja": "jf_alpha"
+  },
+  "total_duration_sec": 165,
+  "processing": "constant gain only plus cue repositioning; no new speech generation or speed changes",
+  "loudness_target": "-20 LUFS mono, measured on concatenated phrase ranges, sample peak <= -3 dBFS",
+  "mix_model": "ideal score beat schedule, precompressor estimate, not final stereo LUFS",
+  "tracks": [
+    {
+      "chapter": 1,
+      "language": "en",
+      "voice": "bm_george",
+      "src": "assets/narration/en/00.wav",
+      "source_sha256": "5e7c32bddd8714a04965ec9888428ac530080d0d85ed7d1c77ecf177e2651e18",
+      "sha256": "8ffcb03ea2a0cbeda2dd66c8dfbe0d65bd9ad205a4d2fb8a4266d1ecf4b512dd",
+      "speed": 0.9,
+      "max_start_shift_before": 0.0,
+      "max_start_shift_after": 0.0,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -24.62,
+      "lufs_after": -20.0,
+      "gain_db": 4.62,
+      "peak_after_dbfs": -4.32,
+      "dialogue_score_rms_ratio_before_db": 18.87,
+      "dialogue_score_rms_ratio_after_db": 22.34,
+      "estimated_precompressor_mix_peak_dbfs": -6.28,
+      "cues": [
+        {
+          "text": "What is the geometry of the universe?",
+          "original_start": 0.6,
+          "before_start": 0.6,
+          "after_start": 0.6,
+          "after_end": 3.547708
+        },
+        {
+          "text": "Let us begin with geometry.",
+          "original_start": 7,
+          "before_start": 7.0,
+          "after_start": 7.0,
+          "after_end": 9.564292
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "language": "en",
+      "voice": "bm_george",
+      "src": "assets/narration/en/01.wav",
+      "source_sha256": "984939afd6887a924fbb646476e23b2552f60bd8678e73078601b9528d3eaf3a",
+      "sha256": "bddff74c5f9b464b325ba8c56c9198b3db1d74fea829cd1ea98cab65a0867cf0",
+      "speed": 1.12,
+      "max_start_shift_before": 0.864,
+      "max_start_shift_after": 0.432,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -24.72,
+      "lufs_after": -20.0,
+      "gain_db": 4.72,
+      "peak_after_dbfs": -3.73,
+      "dialogue_score_rms_ratio_before_db": 19.42,
+      "dialogue_score_rms_ratio_after_db": 23.23,
+      "estimated_precompressor_mix_peak_dbfs": -5.67,
+      "cues": [
+        {
+          "text": "Join three points to form a triangle.",
+          "original_start": 0.3,
+          "before_start": 0.3,
+          "after_start": 0.3,
+          "after_end": 2.956833
+        },
+        {
+          "text": "On a plane, the angles sum to 180 degrees.",
+          "original_start": 5.2,
+          "before_start": 5.2,
+          "after_start": 4.767917,
+          "after_end": 8.331917
+        },
+        {
+          "text": "Parallel lines on a plane never meet.",
+          "original_start": 8,
+          "before_start": 8.864,
+          "after_start": 8.431917,
+          "after_end": 11.112625
+        },
+        {
+          "text": "What about on a sphere?",
+          "original_start": 11,
+          "before_start": 11.644708,
+          "after_start": 11.212625,
+          "after_end": 12.722708
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "language": "en",
+      "voice": "bm_george",
+      "src": "assets/narration/en/02.wav",
+      "source_sha256": "d94b09d257e557c82320675a3ab4813739a4f4c3dde78fbe16741f158cb915af",
+      "sha256": "f74f64cc0323088ab3b01be4a9e5cf1fa0a120a575d1e0da5e75e91036460e53",
+      "speed": 0.9,
+      "max_start_shift_before": 0.513,
+      "max_start_shift_after": 0.513,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -24.89,
+      "lufs_after": -20.0,
+      "gain_db": 4.89,
+      "peak_after_dbfs": -3.16,
+      "dialogue_score_rms_ratio_before_db": 18.43,
+      "dialogue_score_rms_ratio_after_db": 22.16,
+      "estimated_precompressor_mix_peak_dbfs": -5.29,
+      "cues": [
+        {
+          "text": "On a sphere, use the equator and two meridians.",
+          "original_start": 0.4,
+          "before_start": 0.4,
+          "after_start": 0.4,
+          "after_end": 4.110583
+        },
+        {
+          "text": "This triangle has a total of 270 degrees.",
+          "original_start": 5,
+          "before_start": 5.0,
+          "after_start": 5.0,
+          "after_end": 9.413
+        },
+        {
+          "text": "In hyperbolic geometry, the angle sum is less than 180 degrees.",
+          "original_start": 9,
+          "before_start": 9.513,
+          "after_start": 9.513,
+          "after_end": 15.487833
+        },
+        {
+          "text": "The angle sum reflects curvature.",
+          "original_start": 17,
+          "before_start": 17.0,
+          "after_start": 17.0,
+          "after_end": 19.893583
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "language": "en",
+      "voice": "bm_george",
+      "src": "assets/narration/en/03.wav",
+      "source_sha256": "f92818fc1d37353a44708f7f889443bce33e5526faf35a05954e913c132e9f23",
+      "sha256": "b779521993af76142b5aed2e332b4cdec45e1ae90573633e43a3bbd2e54ce865",
+      "speed": 1.12,
+      "max_start_shift_before": 0.815,
+      "max_start_shift_after": 0.408,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -24.58,
+      "lufs_after": -20.01,
+      "gain_db": 4.58,
+      "peak_after_dbfs": -3.0,
+      "dialogue_score_rms_ratio_before_db": 20.05,
+      "dialogue_score_rms_ratio_after_db": 23.32,
+      "estimated_precompressor_mix_peak_dbfs": -4.85,
+      "cues": [
+        {
+          "text": "Roll a plane into a cylinder.",
+          "original_start": 0.4,
+          "before_start": 0.4,
+          "after_start": 0.4,
+          "after_end": 2.574875
+        },
+        {
+          "text": "Local distances are preserved; intrinsic curvature is zero.",
+          "original_start": 3.6,
+          "before_start": 3.6,
+          "after_start": 3.192458,
+          "after_end": 7.307375
+        },
+        {
+          "text": "A metric defines spatial distances.",
+          "original_start": 7,
+          "before_start": 7.814917,
+          "after_start": 7.407375,
+          "after_end": 10.0275
+        },
+        {
+          "text": "Geodesics generalize straight lines.",
+          "original_start": 10,
+          "before_start": 10.535042,
+          "after_start": 10.1275,
+          "after_end": 12.715542
+        },
+        {
+          "text": "Now consider light and time.",
+          "original_start": 13,
+          "before_start": 13.223083,
+          "after_start": 13.0,
+          "after_end": 15.087458
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "language": "en",
+      "voice": "bm_george",
+      "src": "assets/narration/en/04.wav",
+      "source_sha256": "320161878803ce20e28a9388cde62f0dbb88614b77ad303ec41a9681bf6403e7",
+      "sha256": "8c3c153565338117d11201b04969d2dfdb7fed8d445678d4a974d41e0cad12a2",
+      "speed": 1.05,
+      "max_start_shift_before": 0.899,
+      "max_start_shift_after": 0.74,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -24.59,
+      "lufs_after": -20.0,
+      "gain_db": 4.59,
+      "peak_after_dbfs": -3.13,
+      "dialogue_score_rms_ratio_before_db": 17.38,
+      "dialogue_score_rms_ratio_after_db": 20.86,
+      "estimated_precompressor_mix_peak_dbfs": -5.09,
+      "cues": [
+        {
+          "text": "Imagine a flash of light in flat spacetime.",
+          "original_start": 0.2,
+          "before_start": 0.2,
+          "after_start": 0.2,
+          "after_end": 3.376625
+        },
+        {
+          "text": "In two spatial dimensions, stack wavefronts along time.",
+          "original_start": 5,
+          "before_start": 5.0,
+          "after_start": 5.0,
+          "after_end": 8.947083
+        },
+        {
+          "text": "This is a light cone.",
+          "original_start": 11,
+          "before_start": 11.0,
+          "after_start": 11.0,
+          "after_end": 12.612542
+        },
+        {
+          "text": "The flash follows the future cone's surface.",
+          "original_start": 14,
+          "before_start": 13.419542,
+          "after_start": 13.260417,
+          "after_end": 16.226458
+        },
+        {
+          "text": "Matter moves inside it.",
+          "original_start": 16.5,
+          "before_start": 16.485583,
+          "after_start": 16.326458,
+          "after_end": 18.440792
+        },
+        {
+          "text": "No signal from this event reaches outside.",
+          "original_start": 18,
+          "before_start": 18.699917,
+          "after_start": 18.540792,
+          "after_end": 21.639458
+        },
+        {
+          "text": "What changes with gravity?",
+          "original_start": 21,
+          "before_start": 21.898583,
+          "after_start": 21.739458,
+          "after_end": 23.760875
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "language": "en",
+      "voice": "bm_george",
+      "src": "assets/narration/en/05.wav",
+      "source_sha256": "1f57ebade5da3fd1fb98423e4b57c7c7a55f9aeca7de5f02865bb3b37dfe0de3",
+      "sha256": "196b7ea66c8772e71adef2ba1be603bf841859706369678619b3e44ee9434082",
+      "speed": 0.9,
+      "max_start_shift_before": 0.0,
+      "max_start_shift_after": 0.0,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -24.56,
+      "lufs_after": -20.0,
+      "gain_db": 4.56,
+      "peak_after_dbfs": -3.22,
+      "dialogue_score_rms_ratio_before_db": 11.8,
+      "dialogue_score_rms_ratio_after_db": 15.2,
+      "estimated_precompressor_mix_peak_dbfs": -5.41,
+      "cues": [
+        {
+          "text": "General relativity relates matter and energy to spacetime curvature.",
+          "original_start": 0.3,
+          "before_start": 0.3,
+          "after_start": 0.3,
+          "after_end": 5.703833
+        },
+        {
+          "text": "Track the same orbit through time.",
+          "original_start": 8,
+          "before_start": 8.0,
+          "after_start": 8.0,
+          "after_end": 10.437833
+        },
+        {
+          "text": "This path is its worldline.",
+          "original_start": 11,
+          "before_start": 11.0,
+          "after_start": 11.0,
+          "after_end": 13.234708
+        },
+        {
+          "text": "Free fall and light follow spacetime geometry.",
+          "original_start": 14,
+          "before_start": 14.0,
+          "after_start": 14.0,
+          "after_end": 17.863875
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "language": "en",
+      "voice": "bm_george",
+      "src": "assets/narration/en/06.wav",
+      "source_sha256": "cdbf30a54e9b8d284d0f2bb09523edf264a74ed8999ec64b439602c4685b554d",
+      "sha256": "9fb31c6b8de58ec54c2a92e939df1ec3da82082cb92e1ae36d8848df059e741a",
+      "speed": 0.98,
+      "max_start_shift_before": 0.497,
+      "max_start_shift_after": 0.497,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -24.61,
+      "lufs_after": -20.0,
+      "gain_db": 4.61,
+      "peak_after_dbfs": -4.41,
+      "dialogue_score_rms_ratio_before_db": 8.98,
+      "dialogue_score_rms_ratio_after_db": 12.43,
+      "estimated_precompressor_mix_peak_dbfs": -6.18,
+      "cues": [
+        {
+          "text": "Light travels from a distant galaxy.",
+          "original_start": 0.2,
+          "before_start": 0.2,
+          "after_start": 0.2,
+          "after_end": 2.89525
+        },
+        {
+          "text": "A foreground mass bends its light.",
+          "original_start": 3.5,
+          "before_start": 3.5,
+          "after_start": 3.5,
+          "after_end": 6.097333
+        },
+        {
+          "text": "One galaxy appears as multiple images.",
+          "original_start": 8,
+          "before_start": 8.0,
+          "after_start": 8.0,
+          "after_end": 11.387375
+        },
+        {
+          "text": "With a symmetric lens and exact alignment, an Einstein ring appears.",
+          "original_start": 11,
+          "before_start": 11.487375,
+          "after_start": 11.487375,
+          "after_end": 16.282208
+        },
+        {
+          "text": "Now a stronger field: a black hole.",
+          "original_start": 17.5,
+          "before_start": 17.5,
+          "after_start": 17.5,
+          "after_end": 20.220042
+        },
+        {
+          "text": "Light cannot escape from inside the event horizon.",
+          "original_start": 21,
+          "before_start": 20.503333,
+          "after_start": 20.503333,
+          "after_end": 24.131667
+        },
+        {
+          "text": "The shadow differs from the horizon.",
+          "original_start": 24.2,
+          "before_start": 24.231667,
+          "after_start": 24.231667,
+          "after_end": 26.92
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "language": "en",
+      "voice": "bm_george",
+      "src": "assets/narration/en/07.wav",
+      "source_sha256": "bc5378c1e520e4c87e910ef2a5231ef92efaeb38641bc791cb939ccb486f3980",
+      "sha256": "1ced25f82987e8f1e9256b9c98ef0594db82817aa91c50f02b1cd7ce3b398aca",
+      "speed": 0.9,
+      "max_start_shift_before": 0.655,
+      "max_start_shift_after": 0.655,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -24.71,
+      "lufs_after": -20.0,
+      "gain_db": 4.71,
+      "peak_after_dbfs": -3.68,
+      "dialogue_score_rms_ratio_before_db": 11.02,
+      "dialogue_score_rms_ratio_after_db": 14.56,
+      "estimated_precompressor_mix_peak_dbfs": -5.39,
+      "cues": [
+        {
+          "text": "Einstein's field equations link matter and energy to spacetime curvature.",
+          "original_start": 2,
+          "before_start": 2.0,
+          "after_start": 2.0,
+          "after_end": 7.409417
+        },
+        {
+          "text": "Freely falling bodies follow geodesics.",
+          "original_start": 8,
+          "before_start": 8.0,
+          "after_start": 8.0,
+          "after_end": 11.274167
+        },
+        {
+          "text": "Merging black holes generate gravitational waves.",
+          "original_start": 12,
+          "before_start": 12.0,
+          "after_start": 12.0,
+          "after_end": 15.951417
+        },
+        {
+          "text": "First directly detected in 2015.",
+          "original_start": 19,
+          "before_start": 18.34475,
+          "after_start": 18.34475,
+          "after_end": 21.92
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "language": "en",
+      "voice": "bm_george",
+      "src": "assets/narration/en/08.wav",
+      "source_sha256": "8724d697bd7db1126393081fd81a3047dfa6d39f1d2e12d24ad49ee29356e97a",
+      "sha256": "5c376e781a73c899aefd8c73af00482337ff1e1dd3376b779d4f6e825503f1d0",
+      "speed": 0.9,
+      "max_start_shift_before": 0.0,
+      "max_start_shift_after": 0.0,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -24.76,
+      "lufs_after": -20.0,
+      "gain_db": 4.76,
+      "peak_after_dbfs": -4.69,
+      "dialogue_score_rms_ratio_before_db": 11.98,
+      "dialogue_score_rms_ratio_after_db": 15.57,
+      "estimated_precompressor_mix_peak_dbfs": -6.92,
+      "cues": [
+        {
+          "text": "Geometry helps us understand the universe.",
+          "original_start": 2,
+          "before_start": 2.0,
+          "after_start": 2.0,
+          "after_end": 5.679333
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "language": "ja",
+      "voice": "jf_alpha",
+      "src": "assets/narration/ja/00.wav",
+      "source_sha256": "edac629a71d88d62ee9ddb6f88c9e2d053b0a0e8312a6eeba741c2f52610f72a",
+      "sha256": "26d653e12039bae78acb8e57be835cfade1146512f52a4363af2f0e46a26b88f",
+      "speed": 0.9,
+      "max_start_shift_before": 0.0,
+      "max_start_shift_after": 0.0,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -23.08,
+      "lufs_after": -20.0,
+      "gain_db": 3.08,
+      "peak_after_dbfs": -5.44,
+      "dialogue_score_rms_ratio_before_db": 19.78,
+      "dialogue_score_rms_ratio_after_db": 21.71,
+      "estimated_precompressor_mix_peak_dbfs": -7.26,
+      "cues": [
+        {
+          "text": "宇宙の空間と時間は、どんな性質を持つのでしょうか。",
+          "original_start": 0.6,
+          "before_start": 0.6,
+          "after_start": 0.6,
+          "after_end": 4.655
+        },
+        {
+          "text": "まず、幾何学から考えてみましょう。",
+          "original_start": 7,
+          "before_start": 7.0,
+          "after_start": 7.0,
+          "after_end": 9.578083
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "language": "ja",
+      "voice": "jf_alpha",
+      "src": "assets/narration/ja/01.wav",
+      "source_sha256": "bb3095ac7996a2137a063e83f07346bc98019e668e177fb8178e4055e0a40b0d",
+      "sha256": "ac3a4eea671ded6f3dd27fc53d948905966b71f6de589a32e0d6e068ca2862d5",
+      "speed": 0.9,
+      "max_start_shift_before": 0.436,
+      "max_start_shift_after": 0.436,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -22.98,
+      "lufs_after": -20.0,
+      "gain_db": 2.98,
+      "peak_after_dbfs": -4.87,
+      "dialogue_score_rms_ratio_before_db": 20.55,
+      "dialogue_score_rms_ratio_after_db": 22.37,
+      "estimated_precompressor_mix_peak_dbfs": -6.76,
+      "cues": [
+        {
+          "text": "3つの点を直線で結ぶと、三角形になります。",
+          "original_start": 0.3,
+          "before_start": 0.3,
+          "after_start": 0.3,
+          "after_end": 4.095333
+        },
+        {
+          "text": "平面では、内角の和は180°です。",
+          "original_start": 5.2,
+          "before_start": 5.2,
+          "after_start": 5.2,
+          "after_end": 8.336292
+        },
+        {
+          "text": "平面の平行線は交わりません。",
+          "original_start": 8,
+          "before_start": 8.436292,
+          "after_start": 8.436292,
+          "after_end": 11.147375
+        },
+        {
+          "text": "では、球面では？",
+          "original_start": 11,
+          "before_start": 11.247375,
+          "after_start": 11.247375,
+          "after_end": 12.832458
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "language": "ja",
+      "voice": "jf_alpha",
+      "src": "assets/narration/ja/02.wav",
+      "source_sha256": "150cc1a49342ddf73a665b17fe13855dc77af9cb6a655fa2fd92dfe0878c78aa",
+      "sha256": "762d12d570761e215cf952742fd635dc28b38bfd67eaabe1f55d28c95b2d6152",
+      "speed": 0.9,
+      "max_start_shift_before": 0.0,
+      "max_start_shift_after": 0.0,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -23.01,
+      "lufs_after": -20.0,
+      "gain_db": 3.01,
+      "peak_after_dbfs": -5.14,
+      "dialogue_score_rms_ratio_before_db": 19.74,
+      "dialogue_score_rms_ratio_after_db": 21.58,
+      "estimated_precompressor_mix_peak_dbfs": -7.28,
+      "cues": [
+        {
+          "text": "球面上で、赤道と2本の経線を辺にします。",
+          "original_start": 0.4,
+          "before_start": 0.4,
+          "after_start": 0.4,
+          "after_end": 4.224708
+        },
+        {
+          "text": "この三角形の内角の和は270°です。",
+          "original_start": 5,
+          "before_start": 5.0,
+          "after_start": 5.0,
+          "after_end": 8.684875
+        },
+        {
+          "text": "双曲幾何学では、内角の和は180°より小さくなります。",
+          "original_start": 9,
+          "before_start": 9.0,
+          "after_start": 9.0,
+          "after_end": 14.070125
+        },
+        {
+          "text": "内角の和は空間の曲率と関係します。",
+          "original_start": 17,
+          "before_start": 17.0,
+          "after_start": 17.0,
+          "after_end": 20.441375
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "language": "ja",
+      "voice": "jf_alpha",
+      "src": "assets/narration/ja/03.wav",
+      "source_sha256": "c738ea06618757bf4089165a8be52aba7526c851134363ea79cc36e07e58e7cf",
+      "sha256": "17b920173af0d9bad856a1dc49cc63513dabc38eb85de39324865df67b89354e",
+      "speed": 0.9,
+      "max_start_shift_before": 0.724,
+      "max_start_shift_after": 0.724,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -22.82,
+      "lufs_after": -20.0,
+      "gain_db": 2.82,
+      "peak_after_dbfs": -5.4,
+      "dialogue_score_rms_ratio_before_db": 21.23,
+      "dialogue_score_rms_ratio_after_db": 22.89,
+      "estimated_precompressor_mix_peak_dbfs": -7.49,
+      "cues": [
+        {
+          "text": "平面を円筒状に丸めます。",
+          "original_start": 0.4,
+          "before_start": 0.4,
+          "after_start": 0.4,
+          "after_end": 2.766542
+        },
+        {
+          "text": "局所的な距離は変わらず、内在的曲率は0です。",
+          "original_start": 3.6,
+          "before_start": 3.6,
+          "after_start": 3.6,
+          "after_end": 7.624083
+        },
+        {
+          "text": "計量は空間の距離を定めます。",
+          "original_start": 7,
+          "before_start": 7.724083,
+          "after_start": 7.724083,
+          "after_end": 10.351167
+        },
+        {
+          "text": "測地線は直線を一般化します。",
+          "original_start": 10,
+          "before_start": 10.451167,
+          "after_start": 10.451167,
+          "after_end": 13.16525
+        },
+        {
+          "text": "次は、光と時間を考えましょう。",
+          "original_start": 13,
+          "before_start": 13.26525,
+          "after_start": 13.26525,
+          "after_end": 15.777
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "language": "ja",
+      "voice": "jf_alpha",
+      "src": "assets/narration/ja/04.wav",
+      "source_sha256": "43027cbf09547fad24aa6fca7fc6aec21c7b2b8f9d359b7a4c95a72e2d43b79c",
+      "sha256": "7c3a5e19deb7992275631be1132a27fe1dc244449493bd9bd0b30ca4e6207641",
+      "speed": 1.12,
+      "max_start_shift_before": 1.137,
+      "max_start_shift_after": 0.971,
+      "timing_status": "needs_listening_review",
+      "lufs_before": -23.12,
+      "lufs_after": -20.0,
+      "gain_db": 3.12,
+      "peak_after_dbfs": -5.25,
+      "dialogue_score_rms_ratio_before_db": 18.4,
+      "dialogue_score_rms_ratio_after_db": 20.36,
+      "estimated_precompressor_mix_peak_dbfs": -7.04,
+      "cues": [
+        {
+          "text": "平坦な時空で、光を一点から放ちます。",
+          "original_start": 0.2,
+          "before_start": 0.2,
+          "after_start": 0.2,
+          "after_end": 3.062208
+        },
+        {
+          "text": "空間を2次元で描き、波面を時間軸に重ねます。",
+          "original_start": 5,
+          "before_start": 5.0,
+          "after_start": 5.0,
+          "after_end": 8.445333
+        },
+        {
+          "text": "これが光円錐です。",
+          "original_start": 11,
+          "before_start": 11.0,
+          "after_start": 11.0,
+          "after_end": 12.573875
+        },
+        {
+          "text": "放たれた光は未来の円錐の表面を進みます。",
+          "original_start": 14,
+          "before_start": 13.195292,
+          "after_start": 13.029083,
+          "after_end": 16.454667
+        },
+        {
+          "text": "物体の世界線は内側です。",
+          "original_start": 16.5,
+          "before_start": 16.720875,
+          "after_start": 16.554667,
+          "after_end": 18.627792
+        },
+        {
+          "text": "外側には、この点から影響が届きません。",
+          "original_start": 18,
+          "before_start": 18.894,
+          "after_start": 18.727792,
+          "after_end": 21.87075
+        },
+        {
+          "text": "では、重力がある場合は？",
+          "original_start": 21,
+          "before_start": 22.136958,
+          "after_start": 21.97075,
+          "after_end": 23.753792
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "language": "ja",
+      "voice": "jf_alpha",
+      "src": "assets/narration/ja/05.wav",
+      "source_sha256": "bb96f091aa8fecc3ebdea96896089cd1991ef343bf637f18feaea5b3e0d0f876",
+      "sha256": "b747dc915ff23a90a48795408035fcde4847dcc72ad5723f1854feb87b555425",
+      "speed": 0.9,
+      "max_start_shift_before": 0.415,
+      "max_start_shift_after": 0.415,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -22.78,
+      "lufs_after": -20.0,
+      "gain_db": 2.78,
+      "peak_after_dbfs": -5.11,
+      "dialogue_score_rms_ratio_before_db": 12.98,
+      "dialogue_score_rms_ratio_after_db": 14.6,
+      "estimated_precompressor_mix_peak_dbfs": -6.87,
+      "cues": [
+        {
+          "text": "一般相対性理論では、物質やエネルギーと時空の曲率が関係します。",
+          "original_start": 0.3,
+          "before_start": 0.3,
+          "after_start": 0.3,
+          "after_end": 6.200208
+        },
+        {
+          "text": "同じ物体の軌道を、時間とともに描きます。",
+          "original_start": 8,
+          "before_start": 8.0,
+          "after_start": 8.0,
+          "after_end": 11.315333
+        },
+        {
+          "text": "この軌跡が世界線です。",
+          "original_start": 11,
+          "before_start": 11.415333,
+          "after_start": 11.415333,
+          "after_end": 13.400292
+        },
+        {
+          "text": "自由落下や光の運動は、時空の幾何学に従います。",
+          "original_start": 14,
+          "before_start": 14.0,
+          "after_start": 14.0,
+          "after_end": 18.158042
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "language": "ja",
+      "voice": "jf_alpha",
+      "src": "assets/narration/ja/06.wav",
+      "source_sha256": "00e816dedbab16f92462186fff3d96c7323e3af5a6bd49dfc5685e1175e5b429",
+      "sha256": "f98c8a2a9d60e65dd6c78b13cc8c688b5057b42e085225f3f4d8d32450f889f6",
+      "speed": 0.9,
+      "max_start_shift_before": 0.402,
+      "max_start_shift_after": 0.402,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -23.15,
+      "lufs_after": -20.0,
+      "gain_db": 3.15,
+      "peak_after_dbfs": -4.67,
+      "dialogue_score_rms_ratio_before_db": 9.99,
+      "dialogue_score_rms_ratio_after_db": 11.97,
+      "estimated_precompressor_mix_peak_dbfs": -6.16,
+      "cues": [
+        {
+          "text": "遠くの銀河から光が届きます。",
+          "original_start": 0.2,
+          "before_start": 0.2,
+          "after_start": 0.2,
+          "after_end": 2.74125
+        },
+        {
+          "text": "途中の天体の重力で、光が曲がります。",
+          "original_start": 3.5,
+          "before_start": 3.5,
+          "after_start": 3.5,
+          "after_end": 6.7235
+        },
+        {
+          "text": "同じ銀河が複数の像に見えます。",
+          "original_start": 8,
+          "before_start": 8.0,
+          "after_start": 8.0,
+          "after_end": 10.767042
+        },
+        {
+          "text": "銀河・レンズ天体・観測者が一直線に。対称なレンズなら輪になります。",
+          "original_start": 11,
+          "before_start": 11.0,
+          "after_start": 11.0,
+          "after_end": 16.358
+        },
+        {
+          "text": "さらに強い重力場、ブラックホールへ。",
+          "original_start": 17.5,
+          "before_start": 17.488542,
+          "after_start": 17.488542,
+          "after_end": 20.497875
+        },
+        {
+          "text": "事象の地平面の内側から光は逃げられません。",
+          "original_start": 21,
+          "before_start": 20.597875,
+          "after_start": 20.597875,
+          "after_end": 24.286792
+        },
+        {
+          "text": "シャドウは地平面とは異なります。",
+          "original_start": 24.2,
+          "before_start": 24.386792,
+          "after_start": 24.386792,
+          "after_end": 26.92
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "language": "ja",
+      "voice": "jf_alpha",
+      "src": "assets/narration/ja/07.wav",
+      "source_sha256": "8c59686370a0e0a5893fea670e81ce7b0942ebd67ed6cc6194120f17c2fde9f4",
+      "sha256": "b98ddd8c6eda84c34b329383c75948f7a2ccefb56446667c43d45d01d370d8fd",
+      "speed": 0.9,
+      "max_start_shift_before": 0.594,
+      "max_start_shift_after": 0.594,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -23.07,
+      "lufs_after": -20.0,
+      "gain_db": 3.07,
+      "peak_after_dbfs": -3.05,
+      "dialogue_score_rms_ratio_before_db": 12.14,
+      "dialogue_score_rms_ratio_after_db": 14.05,
+      "estimated_precompressor_mix_peak_dbfs": -4.9,
+      "cues": [
+        {
+          "text": "物質・エネルギーと時空の曲率を結ぶ、アインシュタイン方程式。",
+          "original_start": 2,
+          "before_start": 2.0,
+          "after_start": 2.0,
+          "after_end": 6.783083
+        },
+        {
+          "text": "自由落下する物体は測地線を進みます。",
+          "original_start": 8,
+          "before_start": 8.0,
+          "after_start": 8.0,
+          "after_end": 11.313458
+        },
+        {
+          "text": "ブラックホールの合体で、重力波が生じます。",
+          "original_start": 12,
+          "before_start": 12.0,
+          "after_start": 12.0,
+          "after_end": 15.313958
+        },
+        {
+          "text": "2015年、初めて直接検出されました。",
+          "original_start": 19,
+          "before_start": 18.405833,
+          "after_start": 18.405833,
+          "after_end": 21.92
+        }
+      ]
+    },
+    {
+      "chapter": 9,
+      "language": "ja",
+      "voice": "jf_alpha",
+      "src": "assets/narration/ja/08.wav",
+      "source_sha256": "d6a66531478b8689465a9390a11ea4dfa51803457d473c634feaadbe57bda7c0",
+      "sha256": "87394649eb3e04bb3a58f0fe8df8ec5ee0276b1c86e83ac3b08895209763d000",
+      "speed": 0.9,
+      "max_start_shift_before": 0.0,
+      "max_start_shift_after": 0.0,
+      "timing_status": "within_0.75s_start_target",
+      "lufs_before": -22.71,
+      "lufs_after": -20.0,
+      "gain_db": 2.71,
+      "peak_after_dbfs": -5.75,
+      "dialogue_score_rms_ratio_before_db": 13.08,
+      "dialogue_score_rms_ratio_after_db": 14.63,
+      "estimated_precompressor_mix_peak_dbfs": -7.76,
+      "cues": [
+        {
+          "text": "幾何学は、宇宙の姿を理解するための言葉です。",
+          "original_start": 2,
+          "before_start": 2.0,
+          "after_start": 2.0,
+          "after_end": 5.578375
+        }
+      ]
+    }
+  ]
+}
