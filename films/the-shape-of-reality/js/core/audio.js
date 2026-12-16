@@ -1,5 +1,5 @@
 import {makeInstrument,scoreEvents} from "./score.js";
-export const DUCK={level:.35,attack:.15,release:.45,bridge:.35,pre:.15};
+export const DUCK={level:.40,attack:.15,release:.55,bridge:.45,pre:.18};
 export function dialogueAt(cues,t){let end=-Infinity;for(const q of cues){if(t>=q.start-DUCK.pre&&t<q.end)return true;if(t>=q.end)end=q.end;else if(q.start-end<=DUCK.bridge&&t>=end&&t<q.start)return true}return false}
 export function testBuffer(ctx,scene,lang){
  const rate=ctx.sampleRate,b=ctx.createBuffer(1,Math.ceil(scene.durationSec*rate),rate),d=b.getChannelData(0),hz=lang==="ja"?330:440;
