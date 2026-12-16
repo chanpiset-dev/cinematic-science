@@ -1,5 +1,5 @@
 {
-  "version": "2.5b-narration-review",
+  "version": "2.6-continuity-preview",
   "narration": {
     "model": "hexgrad/Kokoro-82M",
     "voices": {
@@ -11,12 +11,12 @@
     "license": "Apache-2.0 model; verify voice/output rights before public release",
     "reviewManifest": "assets/narration/review-manifest.json"
   },
-  "captionTiming": "Measured Kokoro cue boundaries; final audiovisual review pending",
+  "captionTiming": "Measured Kokoro cue boundaries preserved; language-specific visual clock maps original animation milestones to narration",
   "music": "Original harmonic sample-style piano and bowed-string synthesis; no external recording",
   "visuals": "Original Canvas2D; 480x280 numerical Schwarzschild disk, harmonized palette, artistic emissivity. Curvature surfaces and paths simplified.",
   "math": "KaTeX 0.16.22 CDN pinned by SRI, native MathML fallback",
   "ending": "Wavefront recap and black-hole/title without duplicated equation",
-  "story": "Progressive geometry, circular wavefront light cone, software perspective mesh, paired field-equation visual. Models schematic.",
+  "story": "Progressive geometry, circular wavefront light cone, software perspective mesh, paired field-equation visual. Models schematic. Chapter joins and selected hard cuts dissolve with narration-aware landmark timing; stable subtitle safe areas.",
   "lensing": "Finite Gaussian source mapped by point mass thin lens; side view angular scale exaggerated; graphical transition to Schwarzschild disk. Generated design stills are references, not scientific evidence.",
   "testAudio": "Original browser-generated non-speech tones, explicit ?audio-test=1 only; no assets or external service"
 }
